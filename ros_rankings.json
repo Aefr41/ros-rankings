@@ -1440,12 +1440,6 @@
     "quick_why": "Injury concern"
   },
   {
-    "player": "Tory Horton (SEA)",
-    "ros_points": 77,
-    "trend": "+0.0",
-    "quick_why": "Steady"
-  },
-  {
     "player": "Dane Key (DEN)",
     "ros_points": 77,
     "trend": "+0.0",
@@ -3648,6 +3642,12 @@
     "quick_why": "Steady"
   },
   {
+    "player": "Tory Horton (SEA)",
+    "ros_points": 76,
+    "trend": "-1.0",
+    "quick_why": "Steady"
+  },
+  {
     "player": "Chris Coleman (None)",
     "ros_points": 76,
     "trend": "+0.0",
@@ -4884,7 +4884,7 @@
     "quick_why": "Steady"
   },
   {
-    "player": "Cameron Ross (None)",
+    "player": "Cameron Ross (KC)",
     "ros_points": 75,
     "trend": "+0.0",
     "quick_why": "Steady"
@@ -8496,12 +8496,6 @@
     "quick_why": "Steady"
   },
   {
-    "player": "Rashod Bateman (BAL)",
-    "ros_points": 74,
-    "trend": "+0.0",
-    "quick_why": "Steady"
-  },
-  {
     "player": "Nick Keizer (None)",
     "ros_points": 74,
     "trend": "+0.0",
@@ -10035,7 +10029,7 @@
     "player": "Andrei Iosivas (CIN)",
     "ros_points": 73,
     "trend": "+0.0",
-    "quick_why": "Injury concern"
+    "quick_why": "Steady"
   },
   {
     "player": "Jaylon Moore (None)",
@@ -10575,6 +10569,12 @@
     "player": "Mark Thompson (None)",
     "ros_points": 73,
     "trend": "+0.0",
+    "quick_why": "Steady"
+  },
+  {
+    "player": "Rashod Bateman (BAL)",
+    "ros_points": 73,
+    "trend": "-1.0",
     "quick_why": "Steady"
   },
   {
@@ -15540,12 +15540,6 @@
     "quick_why": "Veteran downgrade"
   },
   {
-    "player": "Stefon Diggs (WAS)",
-    "ros_points": 68,
-    "trend": "+0.0",
-    "quick_why": "Veteran downgrade"
-  },
-  {
     "player": "Cam Worthy (None)",
     "ros_points": 68,
     "trend": "+0.0",
@@ -16143,6 +16137,12 @@
     "player": "Jordan Akins (None)",
     "ros_points": 67,
     "trend": "+0.0",
+    "quick_why": "Veteran downgrade"
+  },
+  {
+    "player": "Stefon Diggs (WAS)",
+    "ros_points": 67,
+    "trend": "-1.0",
     "quick_why": "Veteran downgrade"
   },
   {
