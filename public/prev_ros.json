@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-30T17:51:43.806117",
+  "timestamp": "2026-12-01T08:09:49.517069",
   "players": {
     "QB": [
       {
@@ -735,7 +735,7 @@
         "rank": 82,
         "player_id": "13415",
         "name": "Haynes King",
-        "injury_status": null,
+        "injury_status": "Out",
         "ros_pts": 75,
         "rank_change": 0,
         "trend": ""
@@ -2301,7 +2301,7 @@
         "rank": 256,
         "player_id": "6185",
         "name": "Easton Stick",
-        "injury_status": null,
+        "injury_status": "Out",
         "ros_pts": 69,
         "rank_change": 0,
         "trend": ""
@@ -2373,7 +2373,7 @@
         "rank": 264,
         "player_id": "4017",
         "name": "Deshaun Watson",
-        "injury_status": "Questionable",
+        "injury_status": "Out",
         "ros_pts": 69,
         "rank_change": 0,
         "trend": ""
@@ -6272,7 +6272,7 @@
         "rank": 342,
         "player_id": "8129",
         "name": "Dameon Pierce",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "ros_pts": 74,
         "rank_change": 0,
         "trend": ""
@@ -6308,7 +6308,7 @@
         "rank": 346,
         "player_id": "8150",
         "name": "Kyren Williams",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "ros_pts": 74,
         "rank_change": 0,
         "trend": ""
@@ -7010,7 +7010,7 @@
         "rank": 424,
         "player_id": "7567",
         "name": "Kenny Gainwell",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "ros_pts": 73,
         "rank_change": 0,
         "trend": ""
@@ -10072,7 +10072,7 @@
         "rank": 80,
         "player_id": "13670",
         "name": "Harrison Wallace III",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "ros_pts": 77,
         "rank_change": 0,
         "trend": ""
@@ -12421,7 +12421,7 @@
         "rank": 341,
         "player_id": "12485",
         "name": "Tez Johnson",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "ros_pts": 76,
         "rank_change": 0,
         "trend": ""
@@ -25149,7 +25149,7 @@
         "rank": 389,
         "player_id": "7531",
         "name": "Feleipe Franks",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "ros_pts": 72,
         "rank_change": 0,
         "trend": ""
