@@ -204,12 +204,6 @@
     "quick_why": "Steady"
   },
   {
-    "player": "Ashton Jeanty (LV)",
-    "ros_points": 78,
-    "trend": "+0.0",
-    "quick_why": "Steady"
-  },
-  {
     "player": "CJ Donaldson (NO)",
     "ros_points": 78,
     "trend": "+0.0",
@@ -355,12 +349,6 @@
   },
   {
     "player": "Isaiah Bond (CLE)",
-    "ros_points": 78,
-    "trend": "+0.0",
-    "quick_why": "Steady"
-  },
-  {
-    "player": "Germie Bernard (PIT)",
     "ros_points": 78,
     "trend": "+0.0",
     "quick_why": "Steady"
@@ -1026,6 +1014,12 @@
     "quick_why": "Injury concern"
   },
   {
+    "player": "Ashton Jeanty (LV)",
+    "ros_points": 77,
+    "trend": "-1.0",
+    "quick_why": "Steady"
+  },
+  {
     "player": "Mitchell Evans (CAR)",
     "ros_points": 77,
     "trend": "+0.0",
@@ -1566,6 +1560,12 @@
     "quick_why": "Steady"
   },
   {
+    "player": "Germie Bernard (PIT)",
+    "ros_points": 77,
+    "trend": "-1.0",
+    "quick_why": "Steady"
+  },
+  {
     "player": "DJ Giddens (IND)",
     "ros_points": 77,
     "trend": "+0.0",
@@ -1812,7 +1812,7 @@
     "quick_why": "Steady"
   },
   {
-    "player": "Dillon Bell (MIN)",
+    "player": "Dillon Bell (CLE)",
     "ros_points": 77,
     "trend": "+0.0",
     "quick_why": "Steady"
@@ -1980,7 +1980,7 @@
     "quick_why": "Steady"
   },
   {
-    "player": "LaJohntay Wester (None)",
+    "player": "LaJohntay Wester (NYG)",
     "ros_points": 76,
     "trend": "+0.0",
     "quick_why": "Steady"
@@ -1992,7 +1992,7 @@
     "quick_why": "Steady"
   },
   {
-    "player": "Ke'Shawn Williams (CIN)",
+    "player": "Ke'Shawn Williams (ARI)",
     "ros_points": 76,
     "trend": "+0.0",
     "quick_why": "Steady"
@@ -9789,7 +9789,7 @@
     "player": "Tyler Shough (NO)",
     "ros_points": 73,
     "trend": "+0.0",
-    "quick_why": "Steady"
+    "quick_why": "Injury concern"
   },
   {
     "player": "Matt Colburn (None)",
@@ -9912,7 +9912,7 @@
     "quick_why": "Steady"
   },
   {
-    "player": "Cody Schrader (None)",
+    "player": "Cody Schrader (DEN)",
     "ros_points": 73,
     "trend": "+0.0",
     "quick_why": "Steady"
@@ -12750,7 +12750,7 @@
     "quick_why": "Steady"
   },
   {
-    "player": "AJ Dillon (CAR)",
+    "player": "AJ Dillon (None)",
     "ros_points": 72,
     "trend": "+0.0",
     "quick_why": "Steady"
@@ -12882,7 +12882,7 @@
     "quick_why": "Steady"
   },
   {
-    "player": "Jauan Jennings (MIN)",
+    "player": "Jauan Jennings (None)",
     "ros_points": 71,
     "trend": "+0.0",
     "quick_why": "Steady"
@@ -14007,7 +14007,7 @@
     "player": "Drew Lock (SEA)",
     "ros_points": 70,
     "trend": "+0.0",
-    "quick_why": "Steady"
+    "quick_why": "Injury concern"
   },
   {
     "player": "Jacob Hollister (None)",
@@ -14328,7 +14328,7 @@
     "quick_why": "Steady"
   },
   {
-    "player": "James Proche II (None)",
+    "player": "James Proche II (TEN)",
     "ros_points": 70,
     "trend": "+0.0",
     "quick_why": "Steady"
@@ -15072,12 +15072,6 @@
     "quick_why": "Injury concern"
   },
   {
-    "player": "Aaron Jones Sr. (MIN)",
-    "ros_points": 69,
-    "trend": "+0.0",
-    "quick_why": "Veteran downgrade"
-  },
-  {
     "player": "Josh Hill (None)",
     "ros_points": 69,
     "trend": "+0.0",
@@ -15555,6 +15549,12 @@
     "player": "Kenzel Doe (None)",
     "ros_points": 68,
     "trend": "+0.0",
+    "quick_why": "Veteran downgrade"
+  },
+  {
+    "player": "Aaron Jones Sr. (MIN)",
+    "ros_points": 68,
+    "trend": "-1.0",
     "quick_why": "Veteran downgrade"
   },
   {
