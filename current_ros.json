@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-04T15:33:13.805608",
+  "timestamp": "2026-12-04T22:54:39.794787",
   "players": {
     "QB": [
       {
@@ -339,7 +339,7 @@
         "rank": 38,
         "player_id": "13272",
         "name": "Carson Beck",
-        "injury_status": "Doubtful",
+        "injury_status": "Out",
         "ros_pts": 76,
         "rank_change": 0,
         "trend": ""
@@ -1212,7 +1212,7 @@
         "rank": 135,
         "player_id": "11559",
         "name": "Michael Penix Jr.",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "ros_pts": 74,
         "rank_change": 0,
         "trend": ""
@@ -1266,7 +1266,7 @@
         "rank": 141,
         "player_id": "8183",
         "name": "Brock Purdy",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "ros_pts": 74,
         "rank_change": 0,
         "trend": ""
@@ -2040,7 +2040,7 @@
         "rank": 227,
         "player_id": "6770",
         "name": "Joe Burrow",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "ros_pts": 71,
         "rank_change": 0,
         "trend": ""
@@ -2454,7 +2454,7 @@
         "rank": 273,
         "player_id": "2306",
         "name": "Jameis Winston",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "ros_pts": 68,
         "rank_change": 0,
         "trend": ""
@@ -3644,7 +3644,7 @@
         "rank": 50,
         "player_id": "12490",
         "name": "Bhayshul Tuten",
-        "injury_status": "Questionable",
+        "injury_status": "Out",
         "ros_pts": 77,
         "rank_change": 0,
         "trend": ""
@@ -4256,7 +4256,7 @@
         "rank": 118,
         "player_id": "9511",
         "name": "Keaton Mitchell",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "ros_pts": 76,
         "rank_change": 0,
         "trend": ""
@@ -4319,7 +4319,7 @@
         "rank": 125,
         "player_id": "11577",
         "name": "Will Shipley",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "ros_pts": 76,
         "rank_change": 0,
         "trend": ""
@@ -4652,7 +4652,7 @@
         "rank": 162,
         "player_id": "12481",
         "name": "Cam Skattebo",
-        "injury_status": "Questionable",
+        "injury_status": "Out",
         "ros_pts": 76,
         "rank_change": 0,
         "trend": ""
@@ -4976,7 +4976,7 @@
         "rank": 198,
         "player_id": "11647",
         "name": "Kimani Vidal",
-        "injury_status": "Doubtful",
+        "injury_status": "Out",
         "ros_pts": 75,
         "rank_change": 0,
         "trend": ""
@@ -5615,7 +5615,7 @@
         "rank": 269,
         "player_id": "8122",
         "name": "Zonovan Knight",
-        "injury_status": "Doubtful",
+        "injury_status": "Out",
         "ros_pts": 75,
         "rank_change": 0,
         "trend": ""
@@ -6578,7 +6578,7 @@
         "rank": 376,
         "player_id": "8138",
         "name": "James Cook III",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "ros_pts": 73,
         "rank_change": 0,
         "trend": ""
@@ -7982,7 +7982,7 @@
         "rank": 532,
         "player_id": "4866",
         "name": "Saquon Barkley",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "ros_pts": 71,
         "rank_change": 0,
         "trend": ""
@@ -8063,7 +8063,7 @@
         "rank": 541,
         "player_id": "7204",
         "name": "Reggie Gilliam",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "ros_pts": 71,
         "rank_change": 0,
         "trend": ""
@@ -8099,7 +8099,7 @@
         "rank": 545,
         "player_id": "5892",
         "name": "David Montgomery",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "ros_pts": 71,
         "rank_change": 0,
         "trend": ""
@@ -8531,7 +8531,7 @@
         "rank": 593,
         "player_id": "4663",
         "name": "Austin Ekeler",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "ros_pts": 69,
         "rank_change": 0,
         "trend": ""
@@ -9532,7 +9532,7 @@
         "rank": 20,
         "player_id": "13726",
         "name": "Camden Brown",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "ros_pts": 78,
         "rank_change": 0,
         "trend": ""
@@ -9667,7 +9667,7 @@
         "rank": 35,
         "player_id": "13298",
         "name": "KC Concepcion Jr.",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "ros_pts": 78,
         "rank_change": 0,
         "trend": ""
@@ -9793,7 +9793,7 @@
         "rank": 49,
         "player_id": "13380",
         "name": "Brenen Thompson",
-        "injury_status": "Questionable",
+        "injury_status": "Out",
         "ros_pts": 77,
         "rank_change": 0,
         "trend": ""
@@ -10063,7 +10063,7 @@
         "rank": 79,
         "player_id": "13670",
         "name": "Harrison Wallace III",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "ros_pts": 77,
         "rank_change": 0,
         "trend": ""
@@ -10720,7 +10720,7 @@
         "rank": 152,
         "player_id": "9487",
         "name": "Parker Washington",
-        "injury_status": "Questionable",
+        "injury_status": "Out",
         "ros_pts": 76,
         "rank_change": 0,
         "trend": ""
@@ -10729,7 +10729,7 @@
         "rank": 153,
         "player_id": "9504",
         "name": "Kayshon Boutte",
-        "injury_status": "Questionable",
+        "injury_status": "Out",
         "ros_pts": 76,
         "rank_change": 0,
         "trend": ""
@@ -11350,7 +11350,7 @@
         "rank": 222,
         "player_id": "11617",
         "name": "Malachi Corley",
-        "injury_status": "Questionable",
+        "injury_status": "Out",
         "ros_pts": 76,
         "rank_change": 0,
         "trend": ""
@@ -11359,7 +11359,7 @@
         "rank": 223,
         "player_id": "12540",
         "name": "Chimere Dike",
-        "injury_status": "Questionable",
+        "injury_status": "Out",
         "ros_pts": 76,
         "rank_change": 0,
         "trend": ""
@@ -11782,7 +11782,7 @@
         "rank": 270,
         "player_id": "12634",
         "name": "Jordan Watkins",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "ros_pts": 76,
         "rank_change": 0,
         "trend": ""
@@ -13015,7 +13015,7 @@
         "rank": 407,
         "player_id": "11650",
         "name": "Luke McCaffrey",
-        "injury_status": "Questionable",
+        "injury_status": "Out",
         "ros_pts": 75,
         "rank_change": 0,
         "trend": ""
@@ -14428,7 +14428,7 @@
         "rank": 564,
         "player_id": "8119",
         "name": "Jahan Dotson",
-        "injury_status": "Questionable",
+        "injury_status": "Out",
         "ros_pts": 74,
         "rank_change": 0,
         "trend": ""
@@ -14734,7 +14734,7 @@
         "rank": 598,
         "player_id": "8135",
         "name": "Treylon Burks",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "ros_pts": 74,
         "rank_change": 0,
         "trend": ""
@@ -15139,7 +15139,7 @@
         "rank": 643,
         "player_id": "10234",
         "name": "Derius Davis",
-        "injury_status": "Questionable",
+        "injury_status": "Out",
         "ros_pts": 74,
         "rank_change": 0,
         "trend": ""
@@ -15715,7 +15715,7 @@
         "rank": 707,
         "player_id": "11056",
         "name": "Jared Wayne",
-        "injury_status": "Questionable",
+        "injury_status": "Out",
         "ros_pts": 74,
         "rank_change": 0,
         "trend": ""
@@ -15913,7 +15913,7 @@
         "rank": 729,
         "player_id": "6783",
         "name": "Jerry Jeudy",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "ros_pts": 73,
         "rank_change": 0,
         "trend": ""
@@ -16939,7 +16939,7 @@
         "rank": 843,
         "player_id": "11320",
         "name": "Nikko Remigio",
-        "injury_status": "Questionable",
+        "injury_status": "Out",
         "ros_pts": 73,
         "rank_change": 0,
         "trend": ""
@@ -16957,7 +16957,7 @@
         "rank": 845,
         "player_id": "9502",
         "name": "Tank Dell",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "ros_pts": 73,
         "rank_change": 0,
         "trend": ""
@@ -18091,7 +18091,7 @@
         "rank": 971,
         "player_id": "5846",
         "name": "DK Metcalf",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "ros_pts": 72,
         "rank_change": 0,
         "trend": ""
@@ -19000,7 +19000,7 @@
         "rank": 1072,
         "player_id": "5872",
         "name": "Deebo Samuel Sr.",
-        "injury_status": "Questionable",
+        "injury_status": "Out",
         "ros_pts": 70,
         "rank_change": 0,
         "trend": ""
@@ -19018,7 +19018,7 @@
         "rank": 1074,
         "player_id": "5947",
         "name": "Jakobi Meyers",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "ros_pts": 70,
         "rank_change": 0,
         "trend": ""
@@ -19099,7 +19099,7 @@
         "rank": 1083,
         "player_id": "8917",
         "name": "KaVontae Turpin",
-        "injury_status": "Questionable",
+        "injury_status": "Out",
         "ros_pts": 70,
         "rank_change": 0,
         "trend": ""
@@ -20215,7 +20215,7 @@
         "rank": 1207,
         "player_id": "4177",
         "name": "Mack Hollins",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "ros_pts": 67,
         "rank_change": 0,
         "trend": ""
@@ -22944,7 +22944,7 @@
         "rank": 144,
         "player_id": "9480",
         "name": "Brenton Strange",
-        "injury_status": "Questionable",
+        "injury_status": "Out",
         "ros_pts": 75,
         "rank_change": 0,
         "trend": ""
@@ -23709,7 +23709,7 @@
         "rank": 229,
         "player_id": "7694",
         "name": "Tommy Tremble",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "ros_pts": 74,
         "rank_change": 0,
         "trend": ""
@@ -23871,7 +23871,7 @@
         "rank": 247,
         "player_id": "7568",
         "name": "Brevin Jordan",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "ros_pts": 74,
         "rank_change": 0,
         "trend": ""
@@ -24123,7 +24123,7 @@
         "rank": 275,
         "player_id": "8172",
         "name": "Greg Dulcich",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "ros_pts": 74,
         "rank_change": 0,
         "trend": ""
@@ -24546,7 +24546,7 @@
         "rank": 322,
         "player_id": "7536",
         "name": "Quintin Morris",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "ros_pts": 73,
         "rank_change": 0,
         "trend": ""
@@ -25149,7 +25149,7 @@
         "rank": 389,
         "player_id": "7531",
         "name": "Feleipe Franks",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "ros_pts": 72,
         "rank_change": 0,
         "trend": ""
@@ -25842,7 +25842,7 @@
         "rank": 466,
         "player_id": "5857",
         "name": "Noah Fant",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "ros_pts": 71,
         "rank_change": 0,
         "trend": ""
@@ -26157,7 +26157,7 @@
         "rank": 501,
         "player_id": "7002",
         "name": "Juwan Johnson",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "ros_pts": 70,
         "rank_change": 0,
         "trend": ""
@@ -26247,7 +26247,7 @@
         "rank": 511,
         "player_id": "5022",
         "name": "Dallas Goedert",
-        "injury_status": "Doubtful",
+        "injury_status": "Out",
         "ros_pts": 69,
         "rank_change": 0,
         "trend": ""
@@ -26805,7 +26805,7 @@
         "rank": 573,
         "player_id": "2505",
         "name": "Darren Waller",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "ros_pts": 66,
         "rank_change": 0,
         "trend": ""
