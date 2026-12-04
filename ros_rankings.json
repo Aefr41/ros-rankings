@@ -60,12 +60,6 @@
     "quick_why": "Injury concern"
   },
   {
-    "player": "Kenny Fletcher Jr. (GB)",
-    "ros_points": 78,
-    "trend": "+0.0",
-    "quick_why": "Steady"
-  },
-  {
     "player": "Jack Endries (CIN)",
     "ros_points": 78,
     "trend": "+0.0",
@@ -222,7 +216,7 @@
     "quick_why": "Steady"
   },
   {
-    "player": "Jaydon Blue (None)",
+    "player": "Jaydon Blue (PHI)",
     "ros_points": 78,
     "trend": "+0.0",
     "quick_why": "Steady"
@@ -561,6 +555,12 @@
     "player": "Emani Bailey (None)",
     "ros_points": 77,
     "trend": "+0.0",
+    "quick_why": "Steady"
+  },
+  {
+    "player": "Kenny Fletcher Jr. (GB)",
+    "ros_points": 77,
+    "trend": "-1.0",
     "quick_why": "Steady"
   },
   {
@@ -1086,7 +1086,7 @@
     "quick_why": "Steady"
   },
   {
-    "player": "Joshua Pitsenberger (HOU)",
+    "player": "Joshua Pitsenberger (None)",
     "ros_points": 77,
     "trend": "+0.0",
     "quick_why": "Steady"
@@ -1269,7 +1269,7 @@
     "player": "Ty Simpson (LAR)",
     "ros_points": 77,
     "trend": "+0.0",
-    "quick_why": "Steady"
+    "quick_why": "Injury concern"
   },
   {
     "player": "Rashad Rochelle (None)",
@@ -3825,7 +3825,7 @@
     "player": "Garrett Nussmeier (KC)",
     "ros_points": 76,
     "trend": "+0.0",
-    "quick_why": "Steady"
+    "quick_why": "Injury concern"
   },
   {
     "player": "Kentrel Bullock (CIN)",
@@ -7778,7 +7778,7 @@
   {
     "player": "Dayton Wade (MIN)",
     "ros_points": 74,
-    "trend": "-1.0",
+    "trend": "+0.0",
     "quick_why": "Steady"
   },
   {
@@ -9714,12 +9714,6 @@
     "quick_why": "Steady"
   },
   {
-    "player": "Grant Calcaterra (PHI)",
-    "ros_points": 73,
-    "trend": "+0.0",
-    "quick_why": "Steady"
-  },
-  {
     "player": "Jordan Veasy (None)",
     "ros_points": 73,
     "trend": "+0.0",
@@ -11196,7 +11190,7 @@
     "quick_why": "Steady"
   },
   {
-    "player": "J.K. Dobbins (DEN)",
+    "player": "J.K. Dobbins (None)",
     "ros_points": 73,
     "trend": "+0.0",
     "quick_why": "Steady"
@@ -11523,6 +11517,12 @@
     "player": "Tanner Gentry (None)",
     "ros_points": 72,
     "trend": "+0.0",
+    "quick_why": "Steady"
+  },
+  {
+    "player": "Grant Calcaterra (PHI)",
+    "ros_points": 72,
+    "trend": "-1.0",
     "quick_why": "Steady"
   },
   {
@@ -12750,7 +12750,7 @@
     "quick_why": "Steady"
   },
   {
-    "player": "AJ Dillon (PHI)",
+    "player": "A.J. Dillon (PHI)",
     "ros_points": 72,
     "trend": "+0.0",
     "quick_why": "Steady"
