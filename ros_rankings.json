@@ -384,12 +384,6 @@
     "quick_why": "Steady"
   },
   {
-    "player": "Denzel Boston (CLE)",
-    "ros_points": 78,
-    "trend": "+0.0",
-    "quick_why": "Steady"
-  },
-  {
     "player": "Ja'Kobi Lane (BAL)",
     "ros_points": 78,
     "trend": "+0.0",
@@ -1605,6 +1599,12 @@
     "player": "Josh Johnson (None)",
     "ros_points": 77,
     "trend": "+0.0",
+    "quick_why": "Steady"
+  },
+  {
+    "player": "Denzel Boston (CLE)",
+    "ros_points": 77,
+    "trend": "-1.0",
     "quick_why": "Steady"
   },
   {
@@ -5271,7 +5271,7 @@
     "player": "RJ Harvey (DEN)",
     "ros_points": 75,
     "trend": "+0.0",
-    "quick_why": "Injury concern"
+    "quick_why": "Steady"
   },
   {
     "player": "Mikah Holder (None)",
@@ -5535,7 +5535,7 @@
     "player": "Jonathan Mingo (DAL)",
     "ros_points": 75,
     "trend": "+0.0",
-    "quick_why": "Steady"
+    "quick_why": "Injury concern"
   },
   {
     "player": "Zander Horvath (None)",
@@ -6300,12 +6300,6 @@
     "quick_why": "Steady"
   },
   {
-    "player": "Graham Mertz (HOU)",
-    "ros_points": 75,
-    "trend": "+0.0",
-    "quick_why": "Injury concern"
-  },
-  {
     "player": "Theo Wease Jr. (LAC)",
     "ros_points": 75,
     "trend": "+0.0",
@@ -6895,12 +6889,6 @@
   },
   {
     "player": "Bisi Johnson (None)",
-    "ros_points": 75,
-    "trend": "+0.0",
-    "quick_why": "Steady"
-  },
-  {
-    "player": "Jackson Hawes (BUF)",
     "ros_points": 75,
     "trend": "+0.0",
     "quick_why": "Steady"
@@ -8586,6 +8574,12 @@
     "quick_why": "Steady"
   },
   {
+    "player": "Graham Mertz (HOU)",
+    "ros_points": 74,
+    "trend": "-1.0",
+    "quick_why": "Injury concern"
+  },
+  {
     "player": "Ellis Merriweather (None)",
     "ros_points": 74,
     "trend": "+0.0",
@@ -9150,6 +9144,12 @@
     "quick_why": "Steady"
   },
   {
+    "player": "Jackson Hawes (BUF)",
+    "ros_points": 74,
+    "trend": "-1.0",
+    "quick_why": "Steady"
+  },
+  {
     "player": "John Samuel Shenker (None)",
     "ros_points": 74,
     "trend": "+0.0",
@@ -9675,7 +9675,7 @@
     "player": "Jake Ferguson (DAL)",
     "ros_points": 73,
     "trend": "+0.0",
-    "quick_why": "Steady"
+    "quick_why": "Injury concern"
   },
   {
     "player": "Isaiah Winstead (None)",
