@@ -81,7 +81,7 @@
     "player": "Justin Joly (MIA)",
     "ros_points": 78,
     "trend": "+0.0",
-    "quick_why": "Steady"
+    "quick_why": "Injury concern"
   },
   {
     "player": "Eli Raridon (NE)",
@@ -417,7 +417,7 @@
     "player": "Drew Allar (PIT)",
     "ros_points": 78,
     "trend": "+0.0",
-    "quick_why": "Steady"
+    "quick_why": "Injury concern"
   },
   {
     "player": "Jack Strand (ATL)",
@@ -867,7 +867,7 @@
     "player": "Eli Heidenreich (PIT)",
     "ros_points": 77,
     "trend": "+0.0",
-    "quick_why": "Steady"
+    "quick_why": "Injury concern"
   },
   {
     "player": "Malachi Carter (None)",
@@ -1485,7 +1485,7 @@
     "player": "Keon Coleman (BUF)",
     "ros_points": 77,
     "trend": "+0.0",
-    "quick_why": "Steady"
+    "quick_why": "Injury concern"
   },
   {
     "player": "Josh Babicz (None)",
@@ -1539,7 +1539,7 @@
     "player": "Ja'Tavion Sanders (CAR)",
     "ros_points": 77,
     "trend": "+0.0",
-    "quick_why": "Steady"
+    "quick_why": "Injury concern"
   },
   {
     "player": "Michael Ezeike (None)",
@@ -2448,12 +2448,6 @@
     "quick_why": "Steady"
   },
   {
-    "player": "Jalen McMillan (TB)",
-    "ros_points": 76,
-    "trend": "+0.0",
-    "quick_why": "Steady"
-  },
-  {
     "player": "Dalevon Campbell (None)",
     "ros_points": 76,
     "trend": "+0.0",
@@ -2751,7 +2745,7 @@
     "player": "Cole Payton (PHI)",
     "ros_points": 76,
     "trend": "+0.0",
-    "quick_why": "Steady"
+    "quick_why": "Injury concern"
   },
   {
     "player": "Ben Sinnott (WAS)",
@@ -4089,7 +4083,7 @@
     "player": "Myles Price (MIN)",
     "ros_points": 76,
     "trend": "+0.0",
-    "quick_why": "Steady"
+    "quick_why": "Injury concern"
   },
   {
     "player": "Tre'Shaun Harrison (None)",
@@ -4179,7 +4173,7 @@
     "player": "Kaden Wetjen (PIT)",
     "ros_points": 76,
     "trend": "+0.0",
-    "quick_why": "Steady"
+    "quick_why": "Injury concern"
   },
   {
     "player": "Anthony Ratliff-Williams (None)",
@@ -4941,12 +4935,18 @@
     "player": "Joey Aguilar (ARI)",
     "ros_points": 75,
     "trend": "+0.0",
-    "quick_why": "Steady"
+    "quick_why": "Injury concern"
   },
   {
     "player": "Deneric Prince (None)",
     "ros_points": 75,
     "trend": "+0.0",
+    "quick_why": "Steady"
+  },
+  {
+    "player": "Jalen McMillan (TB)",
+    "ros_points": 75,
+    "trend": "-1.0",
     "quick_why": "Steady"
   },
   {
@@ -5235,7 +5235,7 @@
     "player": "Haynes King (CAR)",
     "ros_points": 75,
     "trend": "+0.0",
-    "quick_why": "Steady"
+    "quick_why": "Injury concern"
   },
   {
     "player": "David White (None)",
@@ -5625,7 +5625,7 @@
     "player": "Max Brosmer (MIN)",
     "ros_points": 75,
     "trend": "+0.0",
-    "quick_why": "Steady"
+    "quick_why": "Injury concern"
   },
   {
     "player": "Damon Hazelton (None)",
@@ -6213,7 +6213,7 @@
     "player": "Dallen Bentley (DEN)",
     "ros_points": 75,
     "trend": "+0.0",
-    "quick_why": "Steady"
+    "quick_why": "Injury concern"
   },
   {
     "player": "Ainias Smith (None)",
@@ -6885,7 +6885,7 @@
     "player": "Jayden Daniels (WAS)",
     "ros_points": 75,
     "trend": "+0.0",
-    "quick_why": "Steady"
+    "quick_why": "Injury concern"
   },
   {
     "player": "Bisi Johnson (None)",
@@ -11451,7 +11451,7 @@
     "player": "Sam Ehlinger (DEN)",
     "ros_points": 72,
     "trend": "+0.0",
-    "quick_why": "Steady"
+    "quick_why": "Injury concern"
   },
   {
     "player": "Jordan Love (GB)",
@@ -11661,7 +11661,7 @@
     "player": "Lil'Jordan Humphrey (DEN)",
     "ros_points": 72,
     "trend": "+0.0",
-    "quick_why": "Steady"
+    "quick_why": "Injury concern"
   },
   {
     "player": "Tim Jones (JAX)",
@@ -14940,12 +14940,6 @@
     "quick_why": "Veteran downgrade"
   },
   {
-    "player": "Hunter Henry (NE)",
-    "ros_points": 69,
-    "trend": "+0.0",
-    "quick_why": "Veteran downgrade"
-  },
-  {
     "player": "Will Grier (None)",
     "ros_points": 69,
     "trend": "+0.0",
@@ -15405,6 +15399,12 @@
     "player": "Tony Creecy (None)",
     "ros_points": 68,
     "trend": "+0.0",
+    "quick_why": "Veteran downgrade"
+  },
+  {
+    "player": "Hunter Henry (NE)",
+    "ros_points": 68,
+    "trend": "-1.0",
     "quick_why": "Veteran downgrade"
   },
   {
@@ -16173,7 +16173,7 @@
     "player": "Carson Wentz (MIN)",
     "ros_points": 67,
     "trend": "+0.0",
-    "quick_why": "Veteran downgrade"
+    "quick_why": "Injury concern"
   },
   {
     "player": "Damarr Aultman (None)",
