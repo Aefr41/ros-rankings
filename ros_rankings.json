@@ -216,7 +216,7 @@
     "quick_why": "Steady"
   },
   {
-    "player": "Jaydon Blue (PHI)",
+    "player": "Jaydon Blue (None)",
     "ros_points": 78,
     "trend": "+0.0",
     "quick_why": "Steady"
@@ -1476,12 +1476,6 @@
     "quick_why": "Steady"
   },
   {
-    "player": "Carson Steele (None)",
-    "ros_points": 77,
-    "trend": "+0.0",
-    "quick_why": "Steady"
-  },
-  {
     "player": "Keon Coleman (BUF)",
     "ros_points": 77,
     "trend": "+0.0",
@@ -1843,12 +1837,6 @@
   },
   {
     "player": "Sam James (None)",
-    "ros_points": 77,
-    "trend": "+0.0",
-    "quick_why": "Steady"
-  },
-  {
-    "player": "Jameson Geers (None)",
     "ros_points": 77,
     "trend": "+0.0",
     "quick_why": "Steady"
@@ -3780,6 +3768,12 @@
     "quick_why": "Steady"
   },
   {
+    "player": "Carson Steele (PHI)",
+    "ros_points": 76,
+    "trend": "-1.0",
+    "quick_why": "Steady"
+  },
+  {
     "player": "Zach Heins (None)",
     "ros_points": 76,
     "trend": "+0.0",
@@ -4317,6 +4311,12 @@
     "player": "Reggie Roberson (None)",
     "ros_points": 76,
     "trend": "+0.0",
+    "quick_why": "Steady"
+  },
+  {
+    "player": "Jameson Geers (MIA)",
+    "ros_points": 76,
+    "trend": "-1.0",
     "quick_why": "Steady"
   },
   {
@@ -6006,7 +6006,7 @@
     "quick_why": "Injury concern"
   },
   {
-    "player": "Malick Meiga (None)",
+    "player": "Malick Meiga (MIA)",
     "ros_points": 75,
     "trend": "+0.0",
     "quick_why": "Steady"
@@ -6870,7 +6870,7 @@
     "quick_why": "Steady"
   },
   {
-    "player": "Ulysses Bentley (None)",
+    "player": "Ulysses Bentley IV (CLE)",
     "ros_points": 75,
     "trend": "+0.0",
     "quick_why": "Steady"
@@ -7472,7 +7472,7 @@
   {
     "player": "DeMario Douglas (NE)",
     "ros_points": 74,
-    "trend": "-1.0",
+    "trend": "+0.0",
     "quick_why": "Steady"
   },
   {
@@ -7524,7 +7524,7 @@
     "quick_why": "Steady"
   },
   {
-    "player": "Jermar Jefferson (ARI)",
+    "player": "Jermar Jefferson (None)",
     "ros_points": 74,
     "trend": "+0.0",
     "quick_why": "Steady"
@@ -10908,7 +10908,7 @@
     "quick_why": "Steady"
   },
   {
-    "player": "Ihmir Smith-Marsette (None)",
+    "player": "Ihmir Smith-Marsette (BAL)",
     "ros_points": 73,
     "trend": "+0.0",
     "quick_why": "Steady"
@@ -12189,7 +12189,7 @@
     "player": "Tanner Conner (NE)",
     "ros_points": 72,
     "trend": "+0.0",
-    "quick_why": "Steady"
+    "quick_why": "Injury concern"
   },
   {
     "player": "Chester Rogers (None)",
@@ -16026,12 +16026,6 @@
     "quick_why": "Veteran downgrade"
   },
   {
-    "player": "Brandon Allen (None)",
-    "ros_points": 67,
-    "trend": "+0.0",
-    "quick_why": "Veteran downgrade"
-  },
-  {
     "player": "Demetrius Wilson (None)",
     "ros_points": 67,
     "trend": "+0.0",
@@ -16359,6 +16353,12 @@
     "player": "Chris Manhertz (NYG)",
     "ros_points": 66,
     "trend": "+0.0",
+    "quick_why": "Veteran downgrade"
+  },
+  {
+    "player": "Brandon Allen (NE)",
+    "ros_points": 66,
+    "trend": "-1.0",
     "quick_why": "Veteran downgrade"
   },
   {
