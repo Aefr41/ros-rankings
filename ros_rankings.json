@@ -1332,12 +1332,6 @@
     "quick_why": "Steady"
   },
   {
-    "player": "Pat Bryant (DEN)",
-    "ros_points": 77,
-    "trend": "+0.0",
-    "quick_why": "Steady"
-  },
-  {
     "player": "Tetairoa McMillan (CAR)",
     "ros_points": 77,
     "trend": "+0.0",
@@ -3508,6 +3502,12 @@
     "ros_points": 76,
     "trend": "+0.0",
     "quick_why": "Injury concern"
+  },
+  {
+    "player": "Pat Bryant (DEN)",
+    "ros_points": 76,
+    "trend": "-1.0",
+    "quick_why": "Steady"
   },
   {
     "player": "Devwah Whaley (None)",
@@ -9336,12 +9336,6 @@
     "quick_why": "Steady"
   },
   {
-    "player": "Pierre Strong Jr. (GB)",
-    "ros_points": 73,
-    "trend": "+0.0",
-    "quick_why": "Steady"
-  },
-  {
     "player": "Paul Perkins (None)",
     "ros_points": 73,
     "trend": "+0.0",
@@ -11046,12 +11040,6 @@
     "quick_why": "Steady"
   },
   {
-    "player": "Brandon Smith (PIT)",
-    "ros_points": 73,
-    "trend": "+0.0",
-    "quick_why": "Steady"
-  },
-  {
     "player": "Cedric O'Neal (None)",
     "ros_points": 73,
     "trend": "+0.0",
@@ -11301,6 +11289,12 @@
     "player": "Josh Ferguson (None)",
     "ros_points": 72,
     "trend": "+0.0",
+    "quick_why": "Steady"
+  },
+  {
+    "player": "Pierre Strong Jr. (GB)",
+    "ros_points": 72,
+    "trend": "-1.0",
     "quick_why": "Steady"
   },
   {
@@ -12648,6 +12642,12 @@
     "quick_why": "Steady"
   },
   {
+    "player": "Brandon Smith (PIT)",
+    "ros_points": 72,
+    "trend": "-1.0",
+    "quick_why": "Steady"
+  },
+  {
     "player": "Tyler Ervin (None)",
     "ros_points": 72,
     "trend": "+0.0",
@@ -12960,7 +12960,7 @@
     "quick_why": "Steady"
   },
   {
-    "player": "Nick Westbrook-Ikhine (None)",
+    "player": "Nick Westbrook-Ikhine (IND)",
     "ros_points": 71,
     "trend": "+0.0",
     "quick_why": "Steady"
@@ -13375,12 +13375,6 @@
   },
   {
     "player": "Stetson Bennett IV (LAR)",
-    "ros_points": 71,
-    "trend": "+0.0",
-    "quick_why": "Steady"
-  },
-  {
-    "player": "Joe Burrow (CIN)",
     "ros_points": 71,
     "trend": "+0.0",
     "quick_why": "Steady"
@@ -14355,6 +14349,12 @@
     "player": "Trenton Irwin (None)",
     "ros_points": 70,
     "trend": "+0.0",
+    "quick_why": "Steady"
+  },
+  {
+    "player": "Joe Burrow (CIN)",
+    "ros_points": 70,
+    "trend": "-1.0",
     "quick_why": "Steady"
   },
   {
