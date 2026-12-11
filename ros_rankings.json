@@ -783,7 +783,7 @@
     "player": "Gavin Bartholomew (MIN)",
     "ros_points": 77,
     "trend": "+0.0",
-    "quick_why": "Steady"
+    "quick_why": "Injury concern"
   },
   {
     "player": "Tre Stewart (None)",
@@ -3506,7 +3506,7 @@
   {
     "player": "Pat Bryant (DEN)",
     "ros_points": 76,
-    "trend": "-1.0",
+    "trend": "+0.0",
     "quick_why": "Steady"
   },
   {
@@ -3729,7 +3729,7 @@
     "player": "Kyle Williams (NE)",
     "ros_points": 76,
     "trend": "+0.0",
-    "quick_why": "Steady"
+    "quick_why": "Injury concern"
   },
   {
     "player": "Danny Davis (None)",
@@ -5619,7 +5619,7 @@
     "player": "Max Brosmer (MIN)",
     "ros_points": 75,
     "trend": "+0.0",
-    "quick_why": "Steady"
+    "quick_why": "Injury concern"
   },
   {
     "player": "Damon Hazelton (None)",
@@ -11294,7 +11294,7 @@
   {
     "player": "Pierre Strong Jr. (GB)",
     "ros_points": 72,
-    "trend": "-1.0",
+    "trend": "+0.0",
     "quick_why": "Steady"
   },
   {
@@ -12644,7 +12644,7 @@
   {
     "player": "Brandon Smith (PIT)",
     "ros_points": 72,
-    "trend": "-1.0",
+    "trend": "+0.0",
     "quick_why": "Steady"
   },
   {
@@ -14354,7 +14354,7 @@
   {
     "player": "Joe Burrow (CIN)",
     "ros_points": 70,
-    "trend": "-1.0",
+    "trend": "+0.0",
     "quick_why": "Steady"
   },
   {
@@ -16167,7 +16167,7 @@
     "player": "Carson Wentz (MIN)",
     "ros_points": 67,
     "trend": "+0.0",
-    "quick_why": "Veteran downgrade"
+    "quick_why": "Injury concern"
   },
   {
     "player": "Damarr Aultman (None)",
@@ -16213,12 +16213,6 @@
   },
   {
     "player": "Garrett Celek (None)",
-    "ros_points": 67,
-    "trend": "+0.0",
-    "quick_why": "Veteran downgrade"
-  },
-  {
-    "player": "Jacoby Brissett (BAL)",
     "ros_points": 67,
     "trend": "+0.0",
     "quick_why": "Veteran downgrade"
@@ -16449,6 +16443,12 @@
     "player": "Donatella Luckett (None)",
     "ros_points": 66,
     "trend": "+0.0",
+    "quick_why": "Veteran downgrade"
+  },
+  {
+    "player": "Jacoby Brissett (BAL)",
+    "ros_points": 66,
+    "trend": "-1.0",
     "quick_why": "Veteran downgrade"
   },
   {
