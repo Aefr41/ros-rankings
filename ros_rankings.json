@@ -138,12 +138,6 @@
     "quick_why": "Injury concern"
   },
   {
-    "player": "Luther Burden III (CHI)",
-    "ros_points": 78,
-    "trend": "+0.0",
-    "quick_why": "Steady"
-  },
-  {
     "player": "RJ Maryland (None)",
     "ros_points": 78,
     "trend": "+0.0",
@@ -292,12 +286,6 @@
     "ros_points": 78,
     "trend": "+0.0",
     "quick_why": "Steady"
-  },
-  {
-    "player": "Barion Brown (NO)",
-    "ros_points": 78,
-    "trend": "+0.0",
-    "quick_why": "Injury concern"
   },
   {
     "player": "Dylan Sampson (CLE)",
@@ -729,6 +717,12 @@
     "player": "Quali Conley (None)",
     "ros_points": 77,
     "trend": "+0.0",
+    "quick_why": "Steady"
+  },
+  {
+    "player": "Luther Burden III (CHI)",
+    "ros_points": 77,
+    "trend": "-1.0",
     "quick_why": "Steady"
   },
   {
@@ -1401,6 +1395,12 @@
     "player": "Matthew Caldwell (LAR)",
     "ros_points": 77,
     "trend": "+0.0",
+    "quick_why": "Injury concern"
+  },
+  {
+    "player": "Barion Brown (NO)",
+    "ros_points": 77,
+    "trend": "-1.0",
     "quick_why": "Injury concern"
   },
   {
@@ -9009,7 +9009,7 @@
     "player": "Jared Wayne (MIA)",
     "ros_points": 74,
     "trend": "+0.0",
-    "quick_why": "Steady"
+    "quick_why": "Injury concern"
   },
   {
     "player": "Cole Turner (MIA)",
@@ -11331,7 +11331,7 @@
     "player": "Charlie Jones (NYG)",
     "ros_points": 72,
     "trend": "+0.0",
-    "quick_why": "Steady"
+    "quick_why": "Injury concern"
   },
   {
     "player": "Pharoh Cooper (None)",
@@ -12487,12 +12487,6 @@
   },
   {
     "player": "LaQuvionte Gonzalez (None)",
-    "ros_points": 72,
-    "trend": "+0.0",
-    "quick_why": "Steady"
-  },
-  {
-    "player": "Devaughn Vele (NO)",
     "ros_points": 72,
     "trend": "+0.0",
     "quick_why": "Steady"
@@ -13770,6 +13764,12 @@
     "quick_why": "Steady"
   },
   {
+    "player": "Devaughn Vele (NO)",
+    "ros_points": 71,
+    "trend": "-1.0",
+    "quick_why": "Steady"
+  },
+  {
     "player": "Ray-Ray McCloud (None)",
     "ros_points": 71,
     "trend": "+0.0",
@@ -13831,12 +13831,6 @@
   },
   {
     "player": "Corey Clement (None)",
-    "ros_points": 71,
-    "trend": "+0.0",
-    "quick_why": "Steady"
-  },
-  {
-    "player": "Stephen Carlson (CHI)",
     "ros_points": 71,
     "trend": "+0.0",
     "quick_why": "Steady"
@@ -14613,6 +14607,12 @@
     "player": "Adam Zaruba (None)",
     "ros_points": 70,
     "trend": "+0.0",
+    "quick_why": "Steady"
+  },
+  {
+    "player": "Stephen Carlson (CHI)",
+    "ros_points": 70,
+    "trend": "-1.0",
     "quick_why": "Steady"
   },
   {
