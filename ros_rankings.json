@@ -282,12 +282,6 @@
     "quick_why": "Steady"
   },
   {
-    "player": "Omar Cooper Jr. (NYJ)",
-    "ros_points": 78,
-    "trend": "+0.0",
-    "quick_why": "Steady"
-  },
-  {
     "player": "Dylan Sampson (CLE)",
     "ros_points": 78,
     "trend": "+0.0",
@@ -1257,7 +1251,7 @@
     "player": "Ty Simpson (LAR)",
     "ros_points": 77,
     "trend": "+0.0",
-    "quick_why": "Steady"
+    "quick_why": "Injury concern"
   },
   {
     "player": "Rashad Rochelle (None)",
@@ -1341,6 +1335,12 @@
     "player": "Makai Polk (None)",
     "ros_points": 77,
     "trend": "+0.0",
+    "quick_why": "Steady"
+  },
+  {
+    "player": "Omar Cooper Jr. (NYJ)",
+    "ros_points": 77,
+    "trend": "-1.0",
     "quick_why": "Steady"
   },
   {
@@ -1587,7 +1587,7 @@
     "player": "Denzel Boston (CLE)",
     "ros_points": 77,
     "trend": "+0.0",
-    "quick_why": "Steady"
+    "quick_why": "Injury concern"
   },
   {
     "player": "Jonah Coleman (DEN)",
@@ -2469,7 +2469,7 @@
     "player": "Tre' Harris (LAC)",
     "ros_points": 76,
     "trend": "+0.0",
-    "quick_why": "Steady"
+    "quick_why": "Injury concern"
   },
   {
     "player": "Garrett Groshek (None)",
@@ -2794,12 +2794,6 @@
     "ros_points": 76,
     "trend": "+0.0",
     "quick_why": "Steady"
-  },
-  {
-    "player": "Chimere Dike (TEN)",
-    "ros_points": 76,
-    "trend": "+0.0",
-    "quick_why": "Injury concern"
   },
   {
     "player": "Marlin Klein (HOU)",
@@ -3345,7 +3339,7 @@
     "player": "Dont'e Thornton Jr. (LV)",
     "ros_points": 76,
     "trend": "+0.0",
-    "quick_why": "Steady"
+    "quick_why": "Injury concern"
   },
   {
     "player": "Dominic Lovett (DET)",
@@ -3957,7 +3951,7 @@
     "player": "Skyler Bell (BUF)",
     "ros_points": 76,
     "trend": "+0.0",
-    "quick_why": "Steady"
+    "quick_why": "Injury concern"
   },
   {
     "player": "Chase Garbers (None)",
@@ -4089,13 +4083,13 @@
     "player": "Brennan Presley (LAR)",
     "ros_points": 76,
     "trend": "+0.0",
-    "quick_why": "Steady"
+    "quick_why": "Injury concern"
   },
   {
     "player": "Malik Benson (LV)",
     "ros_points": 76,
     "trend": "+0.0",
-    "quick_why": "Steady"
+    "quick_why": "Injury concern"
   },
   {
     "player": "JaVonta Payton (None)",
@@ -4443,7 +4437,7 @@
     "player": "Jacob Cowing (SF)",
     "ros_points": 75,
     "trend": "+0.0",
-    "quick_why": "Steady"
+    "quick_why": "Injury concern"
   },
   {
     "player": "Ryan Yurachek (None)",
@@ -5145,7 +5139,7 @@
     "player": "Theo Johnson (NYG)",
     "ros_points": 75,
     "trend": "+0.0",
-    "quick_why": "Steady"
+    "quick_why": "Injury concern"
   },
   {
     "player": "Drew Estrada (None)",
@@ -5374,6 +5368,12 @@
     "ros_points": 75,
     "trend": "+0.0",
     "quick_why": "Steady"
+  },
+  {
+    "player": "Chimere Dike (TEN)",
+    "ros_points": 75,
+    "trend": "-1.0",
+    "quick_why": "Injury concern"
   },
   {
     "player": "Darrell Stewart (None)",
@@ -5997,7 +5997,7 @@
     "player": "MarShawn Lloyd (GB)",
     "ros_points": 75,
     "trend": "+0.0",
-    "quick_why": "Steady"
+    "quick_why": "Injury concern"
   },
   {
     "player": "Malick Meiga (MIA)",
@@ -6315,7 +6315,7 @@
     "player": "Sione Vaki (DET)",
     "ros_points": 75,
     "trend": "+0.0",
-    "quick_why": "Steady"
+    "quick_why": "Injury concern"
   },
   {
     "player": "Isaiah Weston (None)",
@@ -6519,7 +6519,7 @@
     "player": "Carter Runyon (LV)",
     "ros_points": 75,
     "trend": "+0.0",
-    "quick_why": "Steady"
+    "quick_why": "Injury concern"
   },
   {
     "player": "Jalin Hyatt (NYG)",
@@ -6897,7 +6897,7 @@
     "player": "Jalen Cropper (NO)",
     "ros_points": 75,
     "trend": "+0.0",
-    "quick_why": "Steady"
+    "quick_why": "Injury concern"
   },
   {
     "player": "Ty Scott (None)",
@@ -7029,7 +7029,7 @@
     "player": "Jaleel McLaughlin (LAC)",
     "ros_points": 74,
     "trend": "+0.0",
-    "quick_why": "Steady"
+    "quick_why": "Injury concern"
   },
   {
     "player": "Evan Berry (None)",
@@ -7177,12 +7177,6 @@
   },
   {
     "player": "Chris Brooks (GB)",
-    "ros_points": 74,
-    "trend": "+0.0",
-    "quick_why": "Steady"
-  },
-  {
-    "player": "Dylan Laube (LV)",
     "ros_points": 74,
     "trend": "+0.0",
     "quick_why": "Steady"
@@ -7617,7 +7611,7 @@
     "player": "Tucker Kraft (GB)",
     "ros_points": 74,
     "trend": "+0.0",
-    "quick_why": "Steady"
+    "quick_why": "Injury concern"
   },
   {
     "player": "Drew Anderson (None)",
@@ -8205,7 +8199,7 @@
     "player": "Kurtis Rourke (SF)",
     "ros_points": 74,
     "trend": "+0.0",
-    "quick_why": "Steady"
+    "quick_why": "Injury concern"
   },
   {
     "player": "Jordan Scarlett (MIA)",
@@ -9462,6 +9456,12 @@
     "quick_why": "Steady"
   },
   {
+    "player": "Dylan Laube (LV)",
+    "ros_points": 73,
+    "trend": "-1.0",
+    "quick_why": "Steady"
+  },
+  {
     "player": "Cade Otton (TB)",
     "ros_points": 73,
     "trend": "+0.0",
@@ -9723,7 +9723,7 @@
     "player": "Dyami Brown (WAS)",
     "ros_points": 73,
     "trend": "+0.0",
-    "quick_why": "Steady"
+    "quick_why": "Injury concern"
   },
   {
     "player": "Jalen Tolbert (MIA)",
@@ -11904,12 +11904,6 @@
     "quick_why": "Steady"
   },
   {
-    "player": "Tay Martin (DET)",
-    "ros_points": 72,
-    "trend": "+0.0",
-    "quick_why": "Steady"
-  },
-  {
     "player": "Billy Brown (None)",
     "ros_points": 72,
     "trend": "+0.0",
@@ -12720,12 +12714,6 @@
     "quick_why": "Steady"
   },
   {
-    "player": "DK Metcalf (PIT)",
-    "ros_points": 72,
-    "trend": "+0.0",
-    "quick_why": "Steady"
-  },
-  {
     "player": "Reece Horn (None)",
     "ros_points": 72,
     "trend": "+0.0",
@@ -13368,6 +13356,12 @@
     "quick_why": "Steady"
   },
   {
+    "player": "Tay Martin (DET)",
+    "ros_points": 71,
+    "trend": "-1.0",
+    "quick_why": "Steady"
+  },
+  {
     "player": "Stetson Bennett IV (LAR)",
     "ros_points": 71,
     "trend": "+0.0",
@@ -13902,6 +13896,12 @@
     "quick_why": "Steady"
   },
   {
+    "player": "DK Metcalf (PIT)",
+    "ros_points": 71,
+    "trend": "-1.0",
+    "quick_why": "Steady"
+  },
+  {
     "player": "John Bates (WAS)",
     "ros_points": 71,
     "trend": "+0.0",
@@ -14061,7 +14061,7 @@
     "player": "Jake Browning (LAC)",
     "ros_points": 70,
     "trend": "+0.0",
-    "quick_why": "Steady"
+    "quick_why": "Injury concern"
   },
   {
     "player": "Jeff Wilson (None)",
@@ -15219,7 +15219,7 @@
     "player": "Nick Mullens (SEA)",
     "ros_points": 69,
     "trend": "+0.0",
-    "quick_why": "Veteran downgrade"
+    "quick_why": "Injury concern"
   },
   {
     "player": "Geoff Swaim (None)",
@@ -15837,7 +15837,7 @@
     "player": "Brandin Cooks (SF)",
     "ros_points": 67,
     "trend": "+0.0",
-    "quick_why": "Veteran downgrade"
+    "quick_why": "Injury concern"
   },
   {
     "player": "Shane Carden (None)",
