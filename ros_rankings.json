@@ -399,7 +399,7 @@
     "player": "Drew Allar (PIT)",
     "ros_points": 78,
     "trend": "+0.0",
-    "quick_why": "Steady"
+    "quick_why": "Injury concern"
   },
   {
     "player": "Jack Strand (ATL)",
@@ -543,7 +543,7 @@
     "player": "CJ Williams (JAX)",
     "ros_points": 77,
     "trend": "+0.0",
-    "quick_why": "Steady"
+    "quick_why": "Injury concern"
   },
   {
     "player": "Josh Cuevas (BAL)",
@@ -855,7 +855,7 @@
     "player": "Eli Heidenreich (PIT)",
     "ros_points": 77,
     "trend": "+0.0",
-    "quick_why": "Steady"
+    "quick_why": "Injury concern"
   },
   {
     "player": "Malachi Carter (None)",
@@ -1340,7 +1340,7 @@
   {
     "player": "Omar Cooper Jr. (NYJ)",
     "ros_points": 77,
-    "trend": "-1.0",
+    "trend": "+0.0",
     "quick_why": "Steady"
   },
   {
@@ -1498,12 +1498,6 @@
     "ros_points": 77,
     "trend": "+0.0",
     "quick_why": "Steady"
-  },
-  {
-    "player": "Jayden Higgins (HOU)",
-    "ros_points": 77,
-    "trend": "+0.0",
-    "quick_why": "Injury concern"
   },
   {
     "player": "Jaivon Heiligh (None)",
@@ -3786,6 +3780,12 @@
     "quick_why": "Steady"
   },
   {
+    "player": "Jayden Higgins (HOU)",
+    "ros_points": 76,
+    "trend": "-1.0",
+    "quick_why": "Injury concern"
+  },
+  {
     "player": "Michael Wortham (JAX)",
     "ros_points": 76,
     "trend": "+0.0",
@@ -4128,7 +4128,7 @@
     "quick_why": "Steady"
   },
   {
-    "player": "Rivaldo Fairweather (None)",
+    "player": "Rivaldo Fairweather (CHI)",
     "ros_points": 76,
     "trend": "+0.0",
     "quick_why": "Steady"
@@ -4155,7 +4155,7 @@
     "player": "Kaden Wetjen (PIT)",
     "ros_points": 76,
     "trend": "+0.0",
-    "quick_why": "Steady"
+    "quick_why": "Injury concern"
   },
   {
     "player": "Brock Bowers (LV)",
@@ -5082,7 +5082,7 @@
     "quick_why": "Steady"
   },
   {
-    "player": "Gregory Desrosiers Jr. (None)",
+    "player": "Gregory Desrosiers Jr. (LAC)",
     "ros_points": 75,
     "trend": "+0.0",
     "quick_why": "Steady"
@@ -5372,7 +5372,7 @@
   {
     "player": "Chimere Dike (TEN)",
     "ros_points": 75,
-    "trend": "-1.0",
+    "trend": "+0.0",
     "quick_why": "Injury concern"
   },
   {
@@ -9458,7 +9458,7 @@
   {
     "player": "Dylan Laube (LV)",
     "ros_points": 73,
-    "trend": "-1.0",
+    "trend": "+0.0",
     "quick_why": "Steady"
   },
   {
@@ -10161,7 +10161,7 @@
     "player": "Chris Rodriguez Jr. (JAX)",
     "ros_points": 73,
     "trend": "+0.0",
-    "quick_why": "Steady"
+    "quick_why": "Injury concern"
   },
   {
     "player": "Chad Kelly (None)",
@@ -12531,7 +12531,7 @@
     "player": "Travis Homer (PIT)",
     "ros_points": 72,
     "trend": "+0.0",
-    "quick_why": "Steady"
+    "quick_why": "Injury concern"
   },
   {
     "player": "Taquan Mizzell (NYG)",
@@ -13358,7 +13358,7 @@
   {
     "player": "Tay Martin (DET)",
     "ros_points": 71,
-    "trend": "-1.0",
+    "trend": "+0.0",
     "quick_why": "Steady"
   },
   {
@@ -13898,7 +13898,7 @@
   {
     "player": "DK Metcalf (PIT)",
     "ros_points": 71,
-    "trend": "-1.0",
+    "trend": "+0.0",
     "quick_why": "Steady"
   },
   {
