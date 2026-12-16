@@ -912,12 +912,6 @@
     "quick_why": "Steady"
   },
   {
-    "player": "Zach Horton (None)",
-    "ros_points": 77,
-    "trend": "+0.0",
-    "quick_why": "Steady"
-  },
-  {
     "player": "Chris Brazzell II (CAR)",
     "ros_points": 77,
     "trend": "+0.0",
@@ -1297,12 +1291,6 @@
   },
   {
     "player": "Michael Young (None)",
-    "ros_points": 77,
-    "trend": "+0.0",
-    "quick_why": "Steady"
-  },
-  {
-    "player": "Jaydn Ott (KC)",
     "ros_points": 77,
     "trend": "+0.0",
     "quick_why": "Steady"
@@ -1786,12 +1774,6 @@
     "ros_points": 77,
     "trend": "+0.0",
     "quick_why": "Steady"
-  },
-  {
-    "player": "Beaux Collins (ATL)",
-    "ros_points": 77,
-    "trend": "+0.0",
-    "quick_why": "Injury concern"
   },
   {
     "player": "Earnest Edwards (None)",
@@ -2316,12 +2298,6 @@
     "quick_why": "Injury concern"
   },
   {
-    "player": "Jimmy Holiday (KC)",
-    "ros_points": 76,
-    "trend": "+0.0",
-    "quick_why": "Injury concern"
-  },
-  {
     "player": "Shedeur Sanders (CLE)",
     "ros_points": 76,
     "trend": "+0.0",
@@ -2739,7 +2715,7 @@
     "player": "Dan Villari (LAR)",
     "ros_points": 76,
     "trend": "+0.0",
-    "quick_why": "Steady"
+    "quick_why": "Injury concern"
   },
   {
     "player": "Kalil Pimpleton (None)",
@@ -2835,6 +2811,12 @@
     "player": "Praise Olatoke (None)",
     "ros_points": 76,
     "trend": "+0.0",
+    "quick_why": "Steady"
+  },
+  {
+    "player": "Zach Horton (LAR)",
+    "ros_points": 76,
+    "trend": "-1.0",
     "quick_why": "Steady"
   },
   {
@@ -3432,6 +3414,12 @@
     "quick_why": "Steady"
   },
   {
+    "player": "Jaydn Ott (KC)",
+    "ros_points": 76,
+    "trend": "-1.0",
+    "quick_why": "Steady"
+  },
+  {
     "player": "John Mitchell (None)",
     "ros_points": 76,
     "trend": "+0.0",
@@ -3782,7 +3770,7 @@
   {
     "player": "Jayden Higgins (HOU)",
     "ros_points": 76,
-    "trend": "-1.0",
+    "trend": "+0.0",
     "quick_why": "Injury concern"
   },
   {
@@ -4056,12 +4044,6 @@
     "quick_why": "Steady"
   },
   {
-    "player": "Myles Price (MIN)",
-    "ros_points": 76,
-    "trend": "+0.0",
-    "quick_why": "Injury concern"
-  },
-  {
     "player": "Tre'Shaun Harrison (None)",
     "ros_points": 76,
     "trend": "+0.0",
@@ -4258,6 +4240,12 @@
     "ros_points": 76,
     "trend": "+0.0",
     "quick_why": "Steady"
+  },
+  {
+    "player": "Beaux Collins (ATL)",
+    "ros_points": 76,
+    "trend": "-1.0",
+    "quick_why": "Injury concern"
   },
   {
     "player": "Tez Johnson (TB)",
@@ -4792,6 +4780,12 @@
     "ros_points": 75,
     "trend": "+0.0",
     "quick_why": "Steady"
+  },
+  {
+    "player": "Jimmy Holiday (KC)",
+    "ros_points": 75,
+    "trend": "-1.0",
+    "quick_why": "Injury concern"
   },
   {
     "player": "Isaiah Williams (NYJ)",
@@ -6288,7 +6282,7 @@
     "quick_why": "Steady"
   },
   {
-    "player": "Theo Wease Jr. (None)",
+    "player": "Theo Wease Jr. (LAC)",
     "ros_points": 75,
     "trend": "+0.0",
     "quick_why": "Steady"
@@ -6784,6 +6778,12 @@
     "ros_points": 75,
     "trend": "+0.0",
     "quick_why": "Steady"
+  },
+  {
+    "player": "Myles Price (MIN)",
+    "ros_points": 75,
+    "trend": "-1.0",
+    "quick_why": "Injury concern"
   },
   {
     "player": "D'Eriq King (None)",
@@ -7842,12 +7842,6 @@
     "quick_why": "Steady"
   },
   {
-    "player": "George Holani (SEA)",
-    "ros_points": 74,
-    "trend": "+0.0",
-    "quick_why": "Injury concern"
-  },
-  {
     "player": "Darrell Henderson (None)",
     "ros_points": 74,
     "trend": "+0.0",
@@ -8436,7 +8430,7 @@
     "quick_why": "Steady"
   },
   {
-    "player": "Messiah Swinson (None)",
+    "player": "Messiah Swinson (CAR)",
     "ros_points": 74,
     "trend": "+0.0",
     "quick_why": "Steady"
@@ -9432,7 +9426,7 @@
     "quick_why": "Steady"
   },
   {
-    "player": "Jason Brownlee (None)",
+    "player": "Jason Brownlee (LV)",
     "ros_points": 73,
     "trend": "+0.0",
     "quick_why": "Steady"
@@ -10102,6 +10096,12 @@
     "ros_points": 73,
     "trend": "+0.0",
     "quick_why": "Steady"
+  },
+  {
+    "player": "George Holani (SEA)",
+    "ros_points": 73,
+    "trend": "-1.0",
+    "quick_why": "Injury concern"
   },
   {
     "player": "Clayton Tune (BUF)",
@@ -10902,7 +10902,7 @@
     "quick_why": "Steady"
   },
   {
-    "player": "Ihmir Smith-Marsette (BAL)",
+    "player": "Ihmir Smith-Marsette (None)",
     "ros_points": 73,
     "trend": "+0.0",
     "quick_why": "Steady"
@@ -14580,12 +14580,6 @@
     "quick_why": "Steady"
   },
   {
-    "player": "Cedrick Wilson (None)",
-    "ros_points": 70,
-    "trend": "+0.0",
-    "quick_why": "Steady"
-  },
-  {
     "player": "Jamel Johnson (None)",
     "ros_points": 70,
     "trend": "+0.0",
@@ -15181,6 +15175,12 @@
   },
   {
     "player": "Alvin Kamara (NO)",
+    "ros_points": 69,
+    "trend": "+0.0",
+    "quick_why": "Veteran downgrade"
+  },
+  {
+    "player": "Cedrick Wilson Jr. (DET)",
     "ros_points": 69,
     "trend": "+0.0",
     "quick_why": "Veteran downgrade"
