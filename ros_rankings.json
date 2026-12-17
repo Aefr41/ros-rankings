@@ -1746,7 +1746,7 @@
     "quick_why": "Steady"
   },
   {
-    "player": "Tanner Arkin (NE)",
+    "player": "Tanner Arkin (GB)",
     "ros_points": 77,
     "trend": "+0.0",
     "quick_why": "Steady"
@@ -11178,12 +11178,6 @@
     "quick_why": "Steady"
   },
   {
-    "player": "J.K. Dobbins (JAX)",
-    "ros_points": 73,
-    "trend": "+0.0",
-    "quick_why": "Steady"
-  },
-  {
     "player": "Jonathan Taylor (IND)",
     "ros_points": 73,
     "trend": "+0.0",
@@ -12717,6 +12711,12 @@
     "player": "Reece Horn (None)",
     "ros_points": 72,
     "trend": "+0.0",
+    "quick_why": "Steady"
+  },
+  {
+    "player": "J.K. Dobbins (JAX)",
+    "ros_points": 72,
+    "trend": "-1.0",
     "quick_why": "Steady"
   },
   {
