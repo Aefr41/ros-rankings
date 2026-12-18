@@ -888,12 +888,6 @@
     "quick_why": "Steady"
   },
   {
-    "player": "De'Zhaun Stribling (SF)",
-    "ros_points": 77,
-    "trend": "+0.0",
-    "quick_why": "Injury concern"
-  },
-  {
     "player": "Otis Anderson (None)",
     "ros_points": 77,
     "trend": "+0.0",
@@ -1177,12 +1171,6 @@
   },
   {
     "player": "Hunter Bryant (None)",
-    "ros_points": 77,
-    "trend": "+0.0",
-    "quick_why": "Steady"
-  },
-  {
-    "player": "Jack Bech (LV)",
     "ros_points": 77,
     "trend": "+0.0",
     "quick_why": "Steady"
@@ -2760,6 +2748,12 @@
     "quick_why": "Steady"
   },
   {
+    "player": "De'Zhaun Stribling (SF)",
+    "ros_points": 76,
+    "trend": "-1.0",
+    "quick_why": "Injury concern"
+  },
+  {
     "player": "Will Shipley (PHI)",
     "ros_points": 76,
     "trend": "+0.0",
@@ -3177,6 +3171,12 @@
     "player": "Braxton Burmeister (None)",
     "ros_points": 76,
     "trend": "+0.0",
+    "quick_why": "Steady"
+  },
+  {
+    "player": "Jack Bech (LV)",
+    "ros_points": 76,
+    "trend": "-1.0",
     "quick_why": "Steady"
   },
   {
@@ -6012,12 +6012,6 @@
     "quick_why": "Steady"
   },
   {
-    "player": "Jordan Waters (LAR)",
-    "ros_points": 75,
-    "trend": "+0.0",
-    "quick_why": "Steady"
-  },
-  {
     "player": "Jaelen Gill (None)",
     "ros_points": 75,
     "trend": "+0.0",
@@ -6865,12 +6859,6 @@
   },
   {
     "player": "Ulysses Bentley IV (CLE)",
-    "ros_points": 75,
-    "trend": "+0.0",
-    "quick_why": "Steady"
-  },
-  {
-    "player": "Jayden Daniels (WAS)",
     "ros_points": 75,
     "trend": "+0.0",
     "quick_why": "Steady"
@@ -8322,6 +8310,12 @@
     "quick_why": "Steady"
   },
   {
+    "player": "Jordan Waters (LAR)",
+    "ros_points": 74,
+    "trend": "-1.0",
+    "quick_why": "Steady"
+  },
+  {
     "player": "Austin Proehl (None)",
     "ros_points": 74,
     "trend": "+0.0",
@@ -9117,6 +9111,12 @@
     "player": "Dalton Keene (None)",
     "ros_points": 74,
     "trend": "+0.0",
+    "quick_why": "Steady"
+  },
+  {
+    "player": "Jayden Daniels (WAS)",
+    "ros_points": 74,
+    "trend": "-1.0",
     "quick_why": "Steady"
   },
   {
@@ -15927,7 +15927,7 @@
     "player": "Mike Evans (SF)",
     "ros_points": 67,
     "trend": "+0.0",
-    "quick_why": "Veteran downgrade"
+    "quick_why": "Injury concern"
   },
   {
     "player": "Luke Stocker (None)",
