@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-20T19:05:28.224053",
+  "timestamp": "2026-12-20T22:58:07.055300",
   "players": {
     "QB": [
       {
@@ -141,7 +141,7 @@
         "rank": 16,
         "player_id": "13275",
         "name": "Ty Simpson",
-        "injury_status": null,
+        "injury_status": "Out",
         "ros_pts": 77,
         "rank_change": 0,
         "trend": ""
@@ -330,7 +330,7 @@
         "rank": 37,
         "player_id": "13272",
         "name": "Carson Beck",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "ros_pts": 76,
         "rank_change": 0,
         "trend": ""
@@ -672,7 +672,7 @@
         "rank": 75,
         "player_id": "13428",
         "name": "Joey Aguilar",
-        "injury_status": null,
+        "injury_status": "Out",
         "ros_pts": 75,
         "rank_change": 0,
         "trend": ""
@@ -1419,7 +1419,7 @@
         "rank": 158,
         "player_id": "11566",
         "name": "Jayden Daniels",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "ros_pts": 74,
         "rank_change": 0,
         "trend": ""
@@ -1734,7 +1734,7 @@
         "rank": 193,
         "player_id": "7583",
         "name": "Sam Ehlinger",
-        "injury_status": null,
+        "injury_status": "Out",
         "ros_pts": 72,
         "rank_change": 0,
         "trend": ""
@@ -2598,7 +2598,7 @@
         "rank": 289,
         "player_id": "3161",
         "name": "Carson Wentz",
-        "injury_status": null,
+        "injury_status": "Out",
         "ros_pts": 67,
         "rank_change": 0,
         "trend": ""
@@ -2895,7 +2895,7 @@
         "rank": 322,
         "player_id": "260",
         "name": "Josh Johnson",
-        "injury_status": null,
+        "injury_status": "Out",
         "ros_pts": 60,
         "rank_change": 0,
         "trend": ""
@@ -3383,7 +3383,7 @@
         "rank": 22,
         "player_id": "12544",
         "name": "LeQuint Allen Jr.",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "ros_pts": 78,
         "rank_change": 0,
         "trend": ""
@@ -3914,7 +3914,7 @@
         "rank": 81,
         "player_id": "11643",
         "name": "Jaylen Wright",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "ros_pts": 77,
         "rank_change": 0,
         "trend": ""
@@ -4400,7 +4400,7 @@
         "rank": 135,
         "player_id": "9509",
         "name": "Bijan Robinson",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "ros_pts": 76,
         "rank_change": 0,
         "trend": ""
@@ -5255,7 +5255,7 @@
         "rank": 230,
         "player_id": "12533",
         "name": "Jacory Croskey-Merritt",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "ros_pts": 75,
         "rank_change": 0,
         "trend": ""
@@ -6308,7 +6308,7 @@
         "rank": 347,
         "player_id": "9224",
         "name": "Chase Brown",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "ros_pts": 74,
         "rank_change": 0,
         "trend": ""
@@ -7739,7 +7739,7 @@
         "rank": 506,
         "player_id": "5850",
         "name": "Josh Jacobs",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "ros_pts": 72,
         "rank_change": 0,
         "trend": ""
@@ -7856,7 +7856,7 @@
         "rank": 519,
         "player_id": "5995",
         "name": "Justice Hill",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "ros_pts": 71,
         "rank_change": 0,
         "trend": ""
@@ -9352,7 +9352,7 @@
         "rank": 1,
         "player_id": "13279",
         "name": "Carnell Tate",
-        "injury_status": "Questionable",
+        "injury_status": "Out",
         "ros_pts": 79,
         "rank_change": 0,
         "trend": ""
@@ -9514,7 +9514,7 @@
         "rank": 19,
         "player_id": "13726",
         "name": "Camden Brown",
-        "injury_status": null,
+        "injury_status": "Out",
         "ros_pts": 78,
         "rank_change": 0,
         "trend": ""
@@ -11161,7 +11161,7 @@
         "rank": 202,
         "player_id": "13582",
         "name": "Anthony Smith",
-        "injury_status": null,
+        "injury_status": "Out",
         "ros_pts": 76,
         "rank_change": 0,
         "trend": ""
@@ -11557,7 +11557,7 @@
         "rank": 246,
         "player_id": "11994",
         "name": "Kameron Johnson",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "ros_pts": 76,
         "rank_change": 0,
         "trend": ""
@@ -11611,7 +11611,7 @@
         "rank": 252,
         "player_id": "12483",
         "name": "Jack Bech",
-        "injury_status": "Questionable",
+        "injury_status": "Out",
         "ros_pts": 76,
         "rank_change": 0,
         "trend": ""
@@ -11692,7 +11692,7 @@
         "rank": 261,
         "player_id": "12541",
         "name": "Dont'e Thornton Jr.",
-        "injury_status": null,
+        "injury_status": "Out",
         "ros_pts": 76,
         "rank_change": 0,
         "trend": ""
@@ -12232,7 +12232,7 @@
         "rank": 321,
         "player_id": "13011",
         "name": "Brennan Presley",
-        "injury_status": null,
+        "injury_status": "Out",
         "ros_pts": 76,
         "rank_change": 0,
         "trend": ""
@@ -13384,7 +13384,7 @@
         "rank": 449,
         "player_id": "8112",
         "name": "Drake London",
-        "injury_status": "Questionable",
+        "injury_status": "Out",
         "ros_pts": 75,
         "rank_change": 0,
         "trend": ""
@@ -16903,7 +16903,7 @@
         "rank": 840,
         "player_id": "6798",
         "name": "Jalen Reagor",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "ros_pts": 73,
         "rank_change": 0,
         "trend": ""
@@ -17353,7 +17353,7 @@
         "rank": 890,
         "player_id": "5938",
         "name": "Lil'Jordan Humphrey",
-        "injury_status": null,
+        "injury_status": "Out",
         "ros_pts": 72,
         "rank_change": 0,
         "trend": ""
@@ -19081,7 +19081,7 @@
         "rank": 1082,
         "player_id": "8917",
         "name": "KaVontae Turpin",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "ros_pts": 70,
         "rank_change": 0,
         "trend": ""
@@ -20134,7 +20134,7 @@
         "rank": 1199,
         "player_id": "4351",
         "name": "Tim Patrick",
-        "injury_status": null,
+        "injury_status": "Out",
         "ros_pts": 67,
         "rank_change": 0,
         "trend": ""
@@ -22242,7 +22242,7 @@
         "rank": 68,
         "player_id": "12518",
         "name": "Tyler Warren",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "ros_pts": 76,
         "rank_change": 0,
         "trend": ""
@@ -23268,7 +23268,7 @@
         "rank": 182,
         "player_id": "13577",
         "name": "Dallen Bentley",
-        "injury_status": null,
+        "injury_status": "Out",
         "ros_pts": 75,
         "rank_change": 0,
         "trend": ""
@@ -23358,7 +23358,7 @@
         "rank": 192,
         "player_id": "13122",
         "name": "Carter Runyon",
-        "injury_status": null,
+        "injury_status": "Out",
         "ros_pts": 75,
         "rank_change": 0,
         "trend": ""
@@ -23763,7 +23763,7 @@
         "rank": 237,
         "player_id": "8227",
         "name": "Teagan Quitoriano",
-        "injury_status": "Questionable",
+        "injury_status": "Out",
         "ros_pts": 74,
         "rank_change": 0,
         "trend": ""
@@ -24429,7 +24429,7 @@
         "rank": 311,
         "player_id": "8110",
         "name": "Jake Ferguson",
-        "injury_status": "Questionable",
+        "injury_status": "Out",
         "ros_pts": 73,
         "rank_change": 0,
         "trend": ""
@@ -25284,7 +25284,7 @@
         "rank": 406,
         "player_id": "8219",
         "name": "Jelani Woods",
-        "injury_status": null,
+        "injury_status": "Out",
         "ros_pts": 72,
         "rank_change": 0,
         "trend": ""
