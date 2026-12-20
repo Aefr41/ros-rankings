@@ -1,12 +1,12 @@
 {
-  "timestamp": "2026-12-20T14:58:41.578815",
+  "timestamp": "2026-12-20T19:05:28.224053",
   "players": {
     "QB": [
       {
         "rank": 1,
         "player_id": "13289",
         "name": "Drew Allar",
-        "injury_status": null,
+        "injury_status": "Out",
         "ros_pts": 78,
         "rank_change": 0,
         "trend": ""
@@ -15,7 +15,7 @@
         "rank": 2,
         "player_id": "13602",
         "name": "Jack Strand",
-        "injury_status": null,
+        "injury_status": "Out",
         "ros_pts": 78,
         "rank_change": 0,
         "trend": ""
@@ -69,7 +69,7 @@
         "rank": 8,
         "player_id": "13557",
         "name": "Athan Kaliakmanis",
-        "injury_status": null,
+        "injury_status": "Out",
         "ros_pts": 77,
         "rank_change": 0,
         "trend": ""
@@ -546,7 +546,7 @@
         "rank": 61,
         "player_id": "13306",
         "name": "Taylen Green",
-        "injury_status": null,
+        "injury_status": "Out",
         "ros_pts": 76,
         "rank_change": 0,
         "trend": ""
@@ -735,7 +735,7 @@
         "rank": 82,
         "player_id": "13415",
         "name": "Haynes King",
-        "injury_status": null,
+        "injury_status": "Out",
         "ros_pts": 75,
         "rank_change": 0,
         "trend": ""
@@ -906,7 +906,7 @@
         "rank": 101,
         "player_id": "12538",
         "name": "Brady Cook",
-        "injury_status": null,
+        "injury_status": "Out",
         "ros_pts": 75,
         "rank_change": 0,
         "trend": ""
@@ -1608,7 +1608,7 @@
         "rank": 179,
         "player_id": "8161",
         "name": "Malik Willis",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "ros_pts": 73,
         "rank_change": 0,
         "trend": ""
@@ -1860,7 +1860,7 @@
         "rank": 207,
         "player_id": "8002",
         "name": "Shane Buechele",
-        "injury_status": null,
+        "injury_status": "Out",
         "ros_pts": 72,
         "rank_change": 0,
         "trend": ""
@@ -2301,7 +2301,7 @@
         "rank": 256,
         "player_id": "6185",
         "name": "Easton Stick",
-        "injury_status": null,
+        "injury_status": "Out",
         "ros_pts": 69,
         "rank_change": 0,
         "trend": ""
@@ -3212,7 +3212,7 @@
         "rank": 3,
         "player_id": "13302",
         "name": "Adam Randall",
-        "injury_status": null,
+        "injury_status": "Out",
         "ros_pts": 78,
         "rank_change": 0,
         "trend": ""
@@ -3266,7 +3266,7 @@
         "rank": 9,
         "player_id": "12495",
         "name": "Ollie Gordon II",
-        "injury_status": "Questionable",
+        "injury_status": "Out",
         "ros_pts": 78,
         "rank_change": 0,
         "trend": ""
@@ -3275,7 +3275,7 @@
         "rank": 10,
         "player_id": "13403",
         "name": "Jam Miller",
-        "injury_status": null,
+        "injury_status": "Out",
         "ros_pts": 78,
         "rank_change": 0,
         "trend": ""
@@ -3536,7 +3536,7 @@
         "rank": 39,
         "player_id": "13423",
         "name": "Eli Heidenreich",
-        "injury_status": null,
+        "injury_status": "Out",
         "ros_pts": 77,
         "rank_change": 0,
         "trend": ""
@@ -4022,7 +4022,7 @@
         "rank": 93,
         "player_id": "13418",
         "name": "Robert Henry Jr.",
-        "injury_status": null,
+        "injury_status": "Out",
         "ros_pts": 76,
         "rank_change": 0,
         "trend": ""
@@ -5453,7 +5453,7 @@
         "rank": 252,
         "player_id": "11581",
         "name": "MarShawn Lloyd",
-        "injury_status": null,
+        "injury_status": "Out",
         "ros_pts": 75,
         "rank_change": 0,
         "trend": ""
@@ -8540,7 +8540,7 @@
         "rank": 595,
         "player_id": "4147",
         "name": "Samaje Perine",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "ros_pts": 69,
         "rank_change": 0,
         "trend": ""
@@ -9352,7 +9352,7 @@
         "rank": 1,
         "player_id": "13279",
         "name": "Carnell Tate",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "ros_pts": 79,
         "rank_change": 0,
         "trend": ""
@@ -9370,7 +9370,7 @@
         "rank": 3,
         "player_id": "13301",
         "name": "Antonio Williams",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "ros_pts": 78,
         "rank_change": 0,
         "trend": ""
@@ -9541,7 +9541,7 @@
         "rank": 22,
         "player_id": "12503",
         "name": "Isaiah Bond",
-        "injury_status": null,
+        "injury_status": "Out",
         "ros_pts": 78,
         "rank_change": 0,
         "trend": ""
@@ -9721,7 +9721,7 @@
         "rank": 42,
         "player_id": "13554",
         "name": "CJ Williams",
-        "injury_status": null,
+        "injury_status": "Out",
         "ros_pts": 77,
         "rank_change": 0,
         "trend": ""
@@ -10459,7 +10459,7 @@
         "rank": 124,
         "player_id": "13346",
         "name": "Denzel Boston",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "ros_pts": 77,
         "rank_change": 0,
         "trend": ""
@@ -10675,7 +10675,7 @@
         "rank": 148,
         "player_id": "9504",
         "name": "Kayshon Boutte",
-        "injury_status": null,
+        "injury_status": "Out",
         "ros_pts": 76,
         "rank_change": 0,
         "trend": ""
@@ -11710,7 +11710,7 @@
         "rank": 263,
         "player_id": "13420",
         "name": "Bryce Lance",
-        "injury_status": null,
+        "injury_status": "Out",
         "ros_pts": 76,
         "rank_change": 0,
         "trend": ""
@@ -12277,7 +12277,7 @@
         "rank": 326,
         "player_id": "13491",
         "name": "Kaden Wetjen",
-        "injury_status": null,
+        "injury_status": "Out",
         "ros_pts": 76,
         "rank_change": 0,
         "trend": ""
@@ -13384,7 +13384,7 @@
         "rank": 449,
         "player_id": "8112",
         "name": "Drake London",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "ros_pts": 75,
         "rank_change": 0,
         "trend": ""
@@ -15526,7 +15526,7 @@
         "rank": 687,
         "player_id": "8168",
         "name": "Skyy Moore",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "ros_pts": 74,
         "rank_change": 0,
         "trend": ""
@@ -17029,7 +17029,7 @@
         "rank": 854,
         "player_id": "11068",
         "name": "Mitch Tinsley",
-        "injury_status": null,
+        "injury_status": "Out",
         "ros_pts": 73,
         "rank_change": 0,
         "trend": ""
@@ -18397,7 +18397,7 @@
         "rank": 1006,
         "player_id": "6271",
         "name": "Olamide Zaccheaus",
-        "injury_status": null,
+        "injury_status": "Out",
         "ros_pts": 71,
         "rank_change": 0,
         "trend": ""
@@ -21801,7 +21801,7 @@
         "rank": 19,
         "player_id": "13273",
         "name": "Josh Cuevas",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "ros_pts": 77,
         "rank_change": 0,
         "trend": ""
@@ -22116,7 +22116,7 @@
         "rank": 54,
         "player_id": "13827",
         "name": "Tanner Arkin",
-        "injury_status": null,
+        "injury_status": "Out",
         "ros_pts": 77,
         "rank_change": 0,
         "trend": ""
@@ -26796,7 +26796,7 @@
         "rank": 574,
         "player_id": "2505",
         "name": "Darren Waller",
-        "injury_status": "Doubtful",
+        "injury_status": "Out",
         "ros_pts": 66,
         "rank_change": 0,
         "trend": ""
