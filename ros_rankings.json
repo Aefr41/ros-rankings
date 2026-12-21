@@ -1230,12 +1230,6 @@
     "quick_why": "Steady"
   },
   {
-    "player": "Ty Simpson (LAR)",
-    "ros_points": 77,
-    "trend": "+0.0",
-    "quick_why": "Injury concern"
-  },
-  {
     "player": "Rashad Rochelle (None)",
     "ros_points": 77,
     "trend": "+0.0",
@@ -3286,6 +3280,12 @@
     "ros_points": 76,
     "trend": "+0.0",
     "quick_why": "Steady"
+  },
+  {
+    "player": "Ty Simpson (LAR)",
+    "ros_points": 76,
+    "trend": "-1.0",
+    "quick_why": "Injury concern"
   },
   {
     "player": "Travis Dye (None)",
@@ -5439,7 +5439,7 @@
     "player": "Kedon Slovis (ARI)",
     "ros_points": 75,
     "trend": "+0.0",
-    "quick_why": "Steady"
+    "quick_why": "Injury concern"
   },
   {
     "player": "Phillip Brooks (None)",
@@ -5601,7 +5601,7 @@
     "player": "Max Brosmer (MIN)",
     "ros_points": 75,
     "trend": "+0.0",
-    "quick_why": "Steady"
+    "quick_why": "Injury concern"
   },
   {
     "player": "Damon Hazelton (None)",
@@ -9075,7 +9075,7 @@
     "player": "Jeshaun Jones (MIN)",
     "ros_points": 74,
     "trend": "+0.0",
-    "quick_why": "Steady"
+    "quick_why": "Injury concern"
   },
   {
     "player": "Bryce Ford-Wheaton (None)",
