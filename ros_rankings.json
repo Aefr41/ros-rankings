@@ -270,7 +270,7 @@
     "quick_why": "Steady"
   },
   {
-    "player": "Cameron Dorner (None)",
+    "player": "Cameron Dorner (TEN)",
     "ros_points": 78,
     "trend": "+0.0",
     "quick_why": "Steady"
@@ -3783,7 +3783,7 @@
     "player": "Garrett Nussmeier (KC)",
     "ros_points": 76,
     "trend": "+0.0",
-    "quick_why": "Steady"
+    "quick_why": "Injury concern"
   },
   {
     "player": "Kentrel Bullock (CIN)",
@@ -7587,7 +7587,7 @@
     "player": "Treylon Burks (WAS)",
     "ros_points": 74,
     "trend": "+0.0",
-    "quick_why": "Steady"
+    "quick_why": "Injury concern"
   },
   {
     "player": "Tommy Tremble (CAR)",
@@ -9070,12 +9070,6 @@
     "ros_points": 74,
     "trend": "+0.0",
     "quick_why": "Steady"
-  },
-  {
-    "player": "Jeshaun Jones (MIN)",
-    "ros_points": 74,
-    "trend": "+0.0",
-    "quick_why": "Injury concern"
   },
   {
     "player": "Bryce Ford-Wheaton (None)",
@@ -11040,6 +11034,12 @@
     "quick_why": "Steady"
   },
   {
+    "player": "Jeshaun Jones (MIN)",
+    "ros_points": 73,
+    "trend": "-1.0",
+    "quick_why": "Injury concern"
+  },
+  {
     "player": "Cedric O'Neal (None)",
     "ros_points": 73,
     "trend": "+0.0",
@@ -11932,12 +11932,6 @@
     "ros_points": 72,
     "trend": "+0.0",
     "quick_why": "Steady"
-  },
-  {
-    "player": "Feleipe Franks (CAR)",
-    "ros_points": 72,
-    "trend": "+0.0",
-    "quick_why": "Injury concern"
   },
   {
     "player": "Scotty Washington (None)",
@@ -13414,6 +13408,12 @@
     "ros_points": 71,
     "trend": "+0.0",
     "quick_why": "Steady"
+  },
+  {
+    "player": "Feleipe Franks (CAR)",
+    "ros_points": 71,
+    "trend": "-1.0",
+    "quick_why": "Injury concern"
   },
   {
     "player": "Darnell Mooney (NYG)",
@@ -15189,7 +15189,7 @@
     "player": "Mason Rudolph (PIT)",
     "ros_points": 69,
     "trend": "+0.0",
-    "quick_why": "Veteran downgrade"
+    "quick_why": "Injury concern"
   },
   {
     "player": "Terrell Sinkfield (None)",
