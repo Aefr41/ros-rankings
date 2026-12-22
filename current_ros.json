@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-22T16:20:41.623550",
+  "timestamp": "2026-12-22T21:44:51.553963",
   "players": {
     "QB": [
       {
@@ -2184,7 +2184,7 @@
         "rank": 243,
         "player_id": "6770",
         "name": "Joe Burrow",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "ros_pts": 70,
         "rank_change": 0,
         "trend": ""
@@ -16660,7 +16660,7 @@
         "rank": 813,
         "player_id": "7571",
         "name": "Rashod Bateman",
-        "injury_status": null,
+        "injury_status": "NA",
         "ros_pts": 73,
         "rank_change": 0,
         "trend": ""
@@ -17884,7 +17884,7 @@
         "rank": 949,
         "player_id": "6803",
         "name": "Brandon Aiyuk",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "ros_pts": 72,
         "rank_change": 0,
         "trend": ""
