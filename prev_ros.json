@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-23T16:07:59.105286",
+  "timestamp": "2026-12-23T21:43:28.056320",
   "players": {
     "QB": [
       {
@@ -177,7 +177,7 @@
         "rank": 20,
         "player_id": "12500",
         "name": "Quinn Ewers",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "ros_pts": 77,
         "rank_change": 0,
         "trend": ""
@@ -1104,7 +1104,7 @@
         "rank": 123,
         "player_id": "11557",
         "name": "Joe Milton",
-        "injury_status": "Doubtful",
+        "injury_status": "IR",
         "ros_pts": 74,
         "rank_change": 0,
         "trend": ""
@@ -1851,7 +1851,7 @@
         "rank": 206,
         "player_id": "11292",
         "name": "Tommy DeVito",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "ros_pts": 72,
         "rank_change": 0,
         "trend": ""
@@ -3635,7 +3635,7 @@
         "rank": 50,
         "player_id": "12490",
         "name": "Bhayshul Tuten",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "ros_pts": 77,
         "rank_change": 0,
         "trend": ""
@@ -3986,7 +3986,7 @@
         "rank": 89,
         "player_id": "11584",
         "name": "Bucky Irving",
-        "injury_status": "Questionable",
+        "injury_status": "Doubtful",
         "ros_pts": 76,
         "rank_change": 0,
         "trend": ""
@@ -4292,7 +4292,7 @@
         "rank": 123,
         "player_id": "11577",
         "name": "Will Shipley",
-        "injury_status": "Questionable",
+        "injury_status": "Out",
         "ros_pts": 76,
         "rank_change": 0,
         "trend": ""
@@ -6821,7 +6821,7 @@
         "rank": 404,
         "player_id": "10219",
         "name": "Chris Rodriguez Jr.",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "ros_pts": 73,
         "rank_change": 0,
         "trend": ""
@@ -7568,7 +7568,7 @@
         "rank": 487,
         "player_id": "7611",
         "name": "Rhamondre Stevenson",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "ros_pts": 72,
         "rank_change": 0,
         "trend": ""
@@ -7973,7 +7973,7 @@
         "rank": 532,
         "player_id": "4866",
         "name": "Saquon Barkley",
-        "injury_status": "Questionable",
+        "injury_status": "IR",
         "ros_pts": 71,
         "rank_change": 0,
         "trend": ""
@@ -8054,7 +8054,7 @@
         "rank": 541,
         "player_id": "7204",
         "name": "Reggie Gilliam",
-        "injury_status": "Questionable",
+        "injury_status": "Doubtful",
         "ros_pts": 71,
         "rank_change": 0,
         "trend": ""
@@ -11557,7 +11557,7 @@
         "rank": 246,
         "player_id": "11994",
         "name": "Kameron Johnson",
-        "injury_status": "Out",
+        "injury_status": "IR",
         "ros_pts": 76,
         "rank_change": 0,
         "trend": ""
@@ -13690,7 +13690,7 @@
         "rank": 483,
         "player_id": "13150",
         "name": "Darius Cooper",
-        "injury_status": "Questionable",
+        "injury_status": "Out",
         "ros_pts": 75,
         "rank_change": 0,
         "trend": ""
@@ -13960,7 +13960,7 @@
         "rank": 513,
         "player_id": "11762",
         "name": "Anthony Gould",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "ros_pts": 75,
         "rank_change": 0,
         "trend": ""
@@ -14608,7 +14608,7 @@
         "rank": 585,
         "player_id": "9501",
         "name": "DeMario Douglas",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "ros_pts": 74,
         "rank_change": 0,
         "trend": ""
@@ -18397,7 +18397,7 @@
         "rank": 1006,
         "player_id": "6271",
         "name": "Olamide Zaccheaus",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "ros_pts": 71,
         "rank_change": 0,
         "trend": ""
@@ -21666,7 +21666,7 @@
         "rank": 4,
         "player_id": "12517",
         "name": "Colston Loveland",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "ros_pts": 78,
         "rank_change": 0,
         "trend": ""
@@ -21864,7 +21864,7 @@
         "rank": 26,
         "player_id": "13349",
         "name": "Eli Stowers",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "ros_pts": 77,
         "rank_change": 0,
         "trend": ""
@@ -23493,7 +23493,7 @@
         "rank": 207,
         "player_id": "7553",
         "name": "Kyle Pitts Sr.",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "ros_pts": 74,
         "rank_change": 0,
         "trend": ""
@@ -24429,7 +24429,7 @@
         "rank": 311,
         "player_id": "8110",
         "name": "Jake Ferguson",
-        "injury_status": "Questionable",
+        "injury_status": "IR",
         "ros_pts": 73,
         "rank_change": 0,
         "trend": ""
@@ -25401,7 +25401,7 @@
         "rank": 419,
         "player_id": "8489",
         "name": "Drew Ogletree",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "ros_pts": 72,
         "rank_change": 0,
         "trend": ""
