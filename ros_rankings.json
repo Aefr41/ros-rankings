@@ -2757,7 +2757,7 @@
     "player": "Marlin Klein (HOU)",
     "ros_points": 76,
     "trend": "+0.0",
-    "quick_why": "Steady"
+    "quick_why": "Injury concern"
   },
   {
     "player": "Charles McClelland (None)",
@@ -3858,12 +3858,6 @@
     "quick_why": "Steady"
   },
   {
-    "player": "Quentin Skinner (PHI)",
-    "ros_points": 76,
-    "trend": "+0.0",
-    "quick_why": "Steady"
-  },
-  {
     "player": "Kalel Mullings (TEN)",
     "ros_points": 76,
     "trend": "+0.0",
@@ -4581,7 +4575,7 @@
     "player": "Kimani Vidal (LAC)",
     "ros_points": 75,
     "trend": "+0.0",
-    "quick_why": "Injury concern"
+    "quick_why": "Steady"
   },
   {
     "player": "Thyrick Pitts (None)",
@@ -6438,6 +6432,12 @@
     "quick_why": "Steady"
   },
   {
+    "player": "Quentin Skinner (PHI)",
+    "ros_points": 75,
+    "trend": "-1.0",
+    "quick_why": "Steady"
+  },
+  {
     "player": "Reggie White (None)",
     "ros_points": 75,
     "trend": "+0.0",
@@ -7332,7 +7332,7 @@
     "quick_why": "Injury concern"
   },
   {
-    "player": "John FitzPatrick (None)",
+    "player": "John FitzPatrick (KC)",
     "ros_points": 74,
     "trend": "+0.0",
     "quick_why": "Steady"
@@ -15888,12 +15888,6 @@
     "quick_why": "Veteran downgrade"
   },
   {
-    "player": "Davante Adams (LAR)",
-    "ros_points": 67,
-    "trend": "+0.0",
-    "quick_why": "Injury concern"
-  },
-  {
     "player": "Randall Cobb (None)",
     "ros_points": 67,
     "trend": "+0.0",
@@ -16330,6 +16324,12 @@
     "ros_points": 66,
     "trend": "+0.0",
     "quick_why": "Veteran downgrade"
+  },
+  {
+    "player": "Davante Adams (LAR)",
+    "ros_points": 66,
+    "trend": "-1.0",
+    "quick_why": "Injury concern"
   },
   {
     "player": "A.J. Green (None)",
