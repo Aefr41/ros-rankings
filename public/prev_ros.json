@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-24T16:56:02.736706",
+  "timestamp": "2026-12-24T21:45:50.271341",
   "players": {
     "QB": [
       {
@@ -1563,7 +1563,7 @@
         "rank": 174,
         "player_id": "7523",
         "name": "Trevor Lawrence",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "ros_pts": 73,
         "rank_change": 0,
         "trend": ""
@@ -2184,7 +2184,7 @@
         "rank": 243,
         "player_id": "6770",
         "name": "Joe Burrow",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "ros_pts": 70,
         "rank_change": 0,
         "trend": ""
@@ -3194,7 +3194,7 @@
         "rank": 1,
         "player_id": "13287",
         "name": "Jeremiyah Love",
-        "injury_status": "IR",
+        "injury_status": "Questionable",
         "ros_pts": 79,
         "rank_change": 0,
         "trend": ""
@@ -5696,7 +5696,7 @@
         "rank": 279,
         "player_id": "9753",
         "name": "Zach Charbonnet",
-        "injury_status": "Questionable",
+        "injury_status": "Out",
         "ros_pts": 75,
         "rank_change": 0,
         "trend": ""
@@ -6821,7 +6821,7 @@
         "rank": 404,
         "player_id": "10219",
         "name": "Chris Rodriguez Jr.",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "ros_pts": 73,
         "rank_change": 0,
         "trend": ""
@@ -7739,7 +7739,7 @@
         "rank": 506,
         "player_id": "5850",
         "name": "Josh Jacobs",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "ros_pts": 72,
         "rank_change": 0,
         "trend": ""
@@ -8540,7 +8540,7 @@
         "rank": 595,
         "player_id": "4147",
         "name": "Samaje Perine",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "ros_pts": 69,
         "rank_change": 0,
         "trend": ""
@@ -8639,7 +8639,7 @@
         "rank": 606,
         "player_id": "4199",
         "name": "Aaron Jones Sr.",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "ros_pts": 68,
         "rank_change": 0,
         "trend": ""
@@ -9370,7 +9370,7 @@
         "rank": 3,
         "player_id": "13301",
         "name": "Antonio Williams",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "ros_pts": 78,
         "rank_change": 0,
         "trend": ""
@@ -9496,7 +9496,7 @@
         "rank": 17,
         "player_id": "13281",
         "name": "Jordyn Tyson",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "ros_pts": 78,
         "rank_change": 0,
         "trend": ""
@@ -13780,7 +13780,7 @@
         "rank": 493,
         "player_id": "11646",
         "name": "Jalen Coker",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "ros_pts": 75,
         "rank_change": 0,
         "trend": ""
@@ -13960,7 +13960,7 @@
         "rank": 513,
         "player_id": "11762",
         "name": "Anthony Gould",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "ros_pts": 75,
         "rank_change": 0,
         "trend": ""
@@ -14608,7 +14608,7 @@
         "rank": 585,
         "player_id": "9501",
         "name": "DeMario Douglas",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "ros_pts": 74,
         "rank_change": 0,
         "trend": ""
@@ -14725,7 +14725,7 @@
         "rank": 598,
         "player_id": "8135",
         "name": "Treylon Burks",
-        "injury_status": "Doubtful",
+        "injury_status": "Out",
         "ros_pts": 74,
         "rank_change": 0,
         "trend": ""
@@ -16246,7 +16246,7 @@
         "rank": 767,
         "player_id": "8167",
         "name": "Christian Watson",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "ros_pts": 73,
         "rank_change": 0,
         "trend": ""
@@ -18397,7 +18397,7 @@
         "rank": 1006,
         "player_id": "6271",
         "name": "Olamide Zaccheaus",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "ros_pts": 71,
         "rank_change": 0,
         "trend": ""
@@ -20260,7 +20260,7 @@
         "rank": 1213,
         "player_id": "2449",
         "name": "Stefon Diggs",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "ros_pts": 67,
         "rank_change": 0,
         "trend": ""
@@ -26139,7 +26139,7 @@
         "rank": 501,
         "player_id": "4033",
         "name": "David Njoku",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "ros_pts": 70,
         "rank_change": 0,
         "trend": ""
