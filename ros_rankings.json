@@ -279,7 +279,7 @@
     "player": "Camden Brown (DAL)",
     "ros_points": 78,
     "trend": "+0.0",
-    "quick_why": "Steady"
+    "quick_why": "Injury concern"
   },
   {
     "player": "Dylan Sampson (CLE)",
@@ -357,7 +357,7 @@
     "player": "LeQuint Allen Jr. (JAX)",
     "ros_points": 78,
     "trend": "+0.0",
-    "quick_why": "Steady"
+    "quick_why": "Injury concern"
   },
   {
     "player": "Harold Fannin Jr. (CLE)",
@@ -2421,7 +2421,7 @@
     "player": "Tre' Harris (LAC)",
     "ros_points": 76,
     "trend": "+0.0",
-    "quick_why": "Steady"
+    "quick_why": "Injury concern"
   },
   {
     "player": "Garrett Groshek (None)",
@@ -3285,7 +3285,7 @@
     "player": "Ty Simpson (LAR)",
     "ros_points": 76,
     "trend": "+0.0",
-    "quick_why": "Steady"
+    "quick_why": "Injury concern"
   },
   {
     "player": "Travis Dye (None)",
@@ -4059,7 +4059,7 @@
     "player": "Brennan Presley (LAR)",
     "ros_points": 76,
     "trend": "+0.0",
-    "quick_why": "Steady"
+    "quick_why": "Injury concern"
   },
   {
     "player": "Malik Benson (LV)",
@@ -6597,7 +6597,7 @@
     "player": "Michael Mayer (LV)",
     "ros_points": 75,
     "trend": "+0.0",
-    "quick_why": "Steady"
+    "quick_why": "Injury concern"
   },
   {
     "player": "Tanner Mordecai (None)",
@@ -8718,12 +8718,6 @@
     "quick_why": "Steady"
   },
   {
-    "player": "David Martin-Robinson (TEN)",
-    "ros_points": 74,
-    "trend": "+0.0",
-    "quick_why": "Steady"
-  },
-  {
     "player": "Pokey Wilson (None)",
     "ros_points": 74,
     "trend": "+0.0",
@@ -10518,12 +10512,6 @@
     "quick_why": "Steady"
   },
   {
-    "player": "Carlos Washington Jr. (MIA)",
-    "ros_points": 73,
-    "trend": "+0.0",
-    "quick_why": "Steady"
-  },
-  {
     "player": "Sergio Bailey (None)",
     "ros_points": 73,
     "trend": "+0.0",
@@ -10797,6 +10785,12 @@
     "player": "Chris Lacy (None)",
     "ros_points": 73,
     "trend": "+0.0",
+    "quick_why": "Steady"
+  },
+  {
+    "player": "David Martin-Robinson (TEN)",
+    "ros_points": 73,
+    "trend": "-1.0",
     "quick_why": "Steady"
   },
   {
@@ -12186,6 +12180,12 @@
     "quick_why": "Steady"
   },
   {
+    "player": "Carlos Washington Jr. (MIA)",
+    "ros_points": 72,
+    "trend": "-1.0",
+    "quick_why": "Steady"
+  },
+  {
     "player": "Austin Appleby (None)",
     "ros_points": 72,
     "trend": "+0.0",
@@ -13161,7 +13161,7 @@
     "player": "Irvin Charles (SEA)",
     "ros_points": 71,
     "trend": "+0.0",
-    "quick_why": "Steady"
+    "quick_why": "Injury concern"
   },
   {
     "player": "Nick O'Leary (None)",
@@ -14166,12 +14166,6 @@
     "quick_why": "Steady"
   },
   {
-    "player": "Jeremy McNichols (WAS)",
-    "ros_points": 70,
-    "trend": "+0.0",
-    "quick_why": "Injury concern"
-  },
-  {
     "player": "Deebo Samuel Sr. (SF)",
     "ros_points": 70,
     "trend": "+0.0",
@@ -14796,6 +14790,12 @@
     "quick_why": "Veteran downgrade"
   },
   {
+    "player": "Jeremy McNichols (WAS)",
+    "ros_points": 69,
+    "trend": "-1.0",
+    "quick_why": "Injury concern"
+  },
+  {
     "player": "Baker Mayfield (TB)",
     "ros_points": 69,
     "trend": "+0.0",
@@ -15213,7 +15213,7 @@
     "player": "Nick Mullens (SEA)",
     "ros_points": 69,
     "trend": "+0.0",
-    "quick_why": "Veteran downgrade"
+    "quick_why": "Injury concern"
   },
   {
     "player": "Geoff Swaim (None)",
@@ -16461,7 +16461,7 @@
     "player": "Darren Waller (CAR)",
     "ros_points": 66,
     "trend": "+0.0",
-    "quick_why": "Veteran downgrade"
+    "quick_why": "Injury concern"
   },
   {
     "player": "Alex Tanney (None)",
