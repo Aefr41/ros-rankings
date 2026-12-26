@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-26T19:13:47.020589",
+  "timestamp": "2026-12-26T23:14:39.888675",
   "players": {
     "QB": [
       {
@@ -1860,7 +1860,7 @@
         "rank": 207,
         "player_id": "8002",
         "name": "Shane Buechele",
-        "injury_status": null,
+        "injury_status": "Out",
         "ros_pts": 72,
         "rank_change": 0,
         "trend": ""
@@ -6146,7 +6146,7 @@
         "rank": 329,
         "player_id": "8207",
         "name": "Tyler Goodson",
-        "injury_status": "IR",
+        "injury_status": "Questionable",
         "ros_pts": 74,
         "rank_change": 0,
         "trend": ""
@@ -6308,7 +6308,7 @@
         "rank": 347,
         "player_id": "9224",
         "name": "Chase Brown",
-        "injury_status": "Questionable",
+        "injury_status": "Out",
         "ros_pts": 74,
         "rank_change": 0,
         "trend": ""
@@ -8054,7 +8054,7 @@
         "rank": 541,
         "player_id": "7204",
         "name": "Reggie Gilliam",
-        "injury_status": "Out",
+        "injury_status": "IR",
         "ros_pts": 71,
         "rank_change": 0,
         "trend": ""
@@ -9514,7 +9514,7 @@
         "rank": 19,
         "player_id": "13726",
         "name": "Camden Brown",
-        "injury_status": "Out",
+        "injury_status": "IR",
         "ros_pts": 78,
         "rank_change": 0,
         "trend": ""
@@ -11944,7 +11944,7 @@
         "rank": 289,
         "player_id": "13477",
         "name": "Colbie Young",
-        "injury_status": "Questionable",
+        "injury_status": "Out",
         "ros_pts": 76,
         "rank_change": 0,
         "trend": ""
@@ -17884,7 +17884,7 @@
         "rank": 949,
         "player_id": "6803",
         "name": "Brandon Aiyuk",
-        "injury_status": "Questionable",
+        "injury_status": "Out",
         "ros_pts": 72,
         "rank_change": 0,
         "trend": ""
@@ -18505,7 +18505,7 @@
         "rank": 1018,
         "player_id": "7090",
         "name": "Darnell Mooney",
-        "injury_status": "Questionable",
+        "injury_status": "Out",
         "ros_pts": 71,
         "rank_change": 0,
         "trend": ""
@@ -26778,7 +26778,7 @@
         "rank": 572,
         "player_id": "3048",
         "name": "Chris Manhertz",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "ros_pts": 66,
         "rank_change": 0,
         "trend": ""
