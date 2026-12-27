@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-27T17:11:47.540607",
+  "timestamp": "2026-12-27T21:43:01.450697",
   "players": {
     "QB": [
       {
@@ -510,7 +510,7 @@
         "rank": 57,
         "player_id": "13404",
         "name": "Garrett Nussmeier",
-        "injury_status": null,
+        "injury_status": "Out",
         "ros_pts": 76,
         "rank_change": 0,
         "trend": ""
@@ -1230,7 +1230,7 @@
         "rank": 137,
         "player_id": "12477",
         "name": "Kurtis Rourke",
-        "injury_status": null,
+        "injury_status": "Out",
         "ros_pts": 74,
         "rank_change": 0,
         "trend": ""
@@ -2742,7 +2742,7 @@
         "rank": 305,
         "player_id": "1373",
         "name": "Geno Smith",
-        "injury_status": null,
+        "injury_status": "Out",
         "ros_pts": 64,
         "rank_change": 0,
         "trend": ""
@@ -10459,7 +10459,7 @@
         "rank": 124,
         "player_id": "13346",
         "name": "Denzel Boston",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "ros_pts": 77,
         "rank_change": 0,
         "trend": ""
@@ -11683,7 +11683,7 @@
         "rank": 260,
         "player_id": "12541",
         "name": "Dont'e Thornton Jr.",
-        "injury_status": null,
+        "injury_status": "Out",
         "ros_pts": 76,
         "rank_change": 0,
         "trend": ""
@@ -14743,7 +14743,7 @@
         "rank": 600,
         "player_id": "8146",
         "name": "Garrett Wilson",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "ros_pts": 74,
         "rank_change": 0,
         "trend": ""
