@@ -675,7 +675,7 @@
     "player": "Athan Kaliakmanis (WAS)",
     "ros_points": 77,
     "trend": "+0.0",
-    "quick_why": "Steady"
+    "quick_why": "Injury concern"
   },
   {
     "player": "Dontay Demus (None)",
@@ -1914,12 +1914,6 @@
     "quick_why": "Steady"
   },
   {
-    "player": "Ke'Shawn Williams (ARI)",
-    "ros_points": 76,
-    "trend": "+0.0",
-    "quick_why": "Steady"
-  },
-  {
     "player": "Jamie Newman (None)",
     "ros_points": 76,
     "trend": "+0.0",
@@ -1983,7 +1977,7 @@
     "player": "Robert Henry Jr. (WAS)",
     "ros_points": 76,
     "trend": "+0.0",
-    "quick_why": "Steady"
+    "quick_why": "Injury concern"
   },
   {
     "player": "Blake Proehl (None)",
@@ -4482,6 +4476,12 @@
     "quick_why": "Steady"
   },
   {
+    "player": "Ke'Shawn Williams (ARI)",
+    "ros_points": 75,
+    "trend": "-1.0",
+    "quick_why": "Steady"
+  },
+  {
     "player": "Alexander Hollins (None)",
     "ros_points": 75,
     "trend": "+0.0",
@@ -4915,12 +4915,6 @@
   },
   {
     "player": "Michael Hiers (None)",
-    "ros_points": 75,
-    "trend": "+0.0",
-    "quick_why": "Steady"
-  },
-  {
-    "player": "Brenton Strange (JAX)",
     "ros_points": 75,
     "trend": "+0.0",
     "quick_why": "Steady"
@@ -5595,7 +5589,7 @@
     "player": "Max Brosmer (MIN)",
     "ros_points": 75,
     "trend": "+0.0",
-    "quick_why": "Steady"
+    "quick_why": "Injury concern"
   },
   {
     "player": "Damon Hazelton (None)",
@@ -7482,6 +7476,12 @@
     "quick_why": "Steady"
   },
   {
+    "player": "Brenton Strange (JAX)",
+    "ros_points": 74,
+    "trend": "-1.0",
+    "quick_why": "Steady"
+  },
+  {
     "player": "Jeremy Ruckert (NYJ)",
     "ros_points": 74,
     "trend": "+0.0",
@@ -8215,18 +8215,6 @@
   },
   {
     "player": "Jalen Camp (None)",
-    "ros_points": 74,
-    "trend": "+0.0",
-    "quick_why": "Steady"
-  },
-  {
-    "player": "Brock Purdy (SF)",
-    "ros_points": 74,
-    "trend": "+0.0",
-    "quick_why": "Steady"
-  },
-  {
-    "player": "Brevyn Spann-Ford (DAL)",
     "ros_points": 74,
     "trend": "+0.0",
     "quick_why": "Steady"
@@ -10356,9 +10344,21 @@
     "quick_why": "Steady"
   },
   {
+    "player": "Brock Purdy (SF)",
+    "ros_points": 73,
+    "trend": "-1.0",
+    "quick_why": "Steady"
+  },
+  {
     "player": "Brian Hill (None)",
     "ros_points": 73,
     "trend": "+0.0",
+    "quick_why": "Steady"
+  },
+  {
+    "player": "Brevyn Spann-Ford (DAL)",
+    "ros_points": 73,
+    "trend": "-1.0",
     "quick_why": "Steady"
   },
   {
@@ -11031,7 +11031,7 @@
     "player": "Jeshaun Jones (MIN)",
     "ros_points": 73,
     "trend": "+0.0",
-    "quick_why": "Steady"
+    "quick_why": "Injury concern"
   },
   {
     "player": "Cedric O'Neal (None)",
@@ -16161,7 +16161,7 @@
     "player": "Carson Wentz (MIN)",
     "ros_points": 67,
     "trend": "+0.0",
-    "quick_why": "Veteran downgrade"
+    "quick_why": "Injury concern"
   },
   {
     "player": "Damarr Aultman (None)",
