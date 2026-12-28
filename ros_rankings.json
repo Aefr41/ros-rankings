@@ -1515,7 +1515,7 @@
     "player": "Mike Washington Jr. (LV)",
     "ros_points": 77,
     "trend": "+0.0",
-    "quick_why": "Steady"
+    "quick_why": "Injury concern"
   },
   {
     "player": "Jackson Meeks (DET)",
@@ -4242,12 +4242,6 @@
     "quick_why": "Steady"
   },
   {
-    "player": "Kolbe Katsis (DEN)",
-    "ros_points": 76,
-    "trend": "+0.0",
-    "quick_why": "Steady"
-  },
-  {
     "player": "Damion Willis (None)",
     "ros_points": 76,
     "trend": "+0.0",
@@ -6270,12 +6264,6 @@
     "quick_why": "Steady"
   },
   {
-    "player": "Dillon Gabriel (CLE)",
-    "ros_points": 75,
-    "trend": "+0.0",
-    "quick_why": "Steady"
-  },
-  {
     "player": "Terry Swanson (None)",
     "ros_points": 75,
     "trend": "+0.0",
@@ -6879,6 +6867,12 @@
     "player": "Ty Scott (None)",
     "ros_points": 75,
     "trend": "+0.0",
+    "quick_why": "Steady"
+  },
+  {
+    "player": "Kolbe Katsis (DEN)",
+    "ros_points": 75,
+    "trend": "-1.0",
     "quick_why": "Steady"
   },
   {
@@ -8542,6 +8536,12 @@
     "ros_points": 74,
     "trend": "+0.0",
     "quick_why": "Injury concern"
+  },
+  {
+    "player": "Dillon Gabriel (CLE)",
+    "ros_points": 74,
+    "trend": "-1.0",
+    "quick_why": "Steady"
   },
   {
     "player": "Ellis Merriweather (None)",
@@ -11736,12 +11736,6 @@
     "quick_why": "Steady"
   },
   {
-    "player": "Sean McKeon (IND)",
-    "ros_points": 72,
-    "trend": "+0.0",
-    "quick_why": "Steady"
-  },
-  {
     "player": "Tyler Ferguson (None)",
     "ros_points": 72,
     "trend": "+0.0",
@@ -13248,6 +13242,12 @@
     "quick_why": "Steady"
   },
   {
+    "player": "Sean McKeon (IND)",
+    "ros_points": 71,
+    "trend": "-1.0",
+    "quick_why": "Steady"
+  },
+  {
     "player": "Ezekiel Elliott (None)",
     "ros_points": 71,
     "trend": "+0.0",
@@ -14457,7 +14457,7 @@
     "player": "Ian Thomas (LV)",
     "ros_points": 70,
     "trend": "+0.0",
-    "quick_why": "Steady"
+    "quick_why": "Injury concern"
   },
   {
     "player": "Joe Mixon (SEA)",
