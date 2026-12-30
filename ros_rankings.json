@@ -78,7 +78,7 @@
     "quick_why": "Steady"
   },
   {
-    "player": "Justin Joly (None)",
+    "player": "Justin Joly (TEN)",
     "ros_points": 78,
     "trend": "+0.0",
     "quick_why": "Steady"
@@ -969,7 +969,7 @@
     "player": "J.J. McCarthy (NYG)",
     "ros_points": 77,
     "trend": "+0.0",
-    "quick_why": "Steady"
+    "quick_why": "Injury concern"
   },
   {
     "player": "Malachi Fields (NYG)",
@@ -4230,7 +4230,7 @@
     "quick_why": "Steady"
   },
   {
-    "player": "Beaux Collins (None)",
+    "player": "Beaux Collins (PHI)",
     "ros_points": 76,
     "trend": "+0.0",
     "quick_why": "Steady"
@@ -6750,7 +6750,7 @@
     "quick_why": "Steady"
   },
   {
-    "player": "JJ Galbreath (None)",
+    "player": "JJ Galbreath (PIT)",
     "ros_points": 75,
     "trend": "+0.0",
     "quick_why": "Steady"
@@ -9066,7 +9066,7 @@
     "quick_why": "Steady"
   },
   {
-    "player": "Adrian Martinez (None)",
+    "player": "Adrian Martinez (PHI)",
     "ros_points": 74,
     "trend": "+0.0",
     "quick_why": "Steady"
@@ -9232,12 +9232,6 @@
     "ros_points": 74,
     "trend": "+0.0",
     "quick_why": "Steady"
-  },
-  {
-    "player": "Salvon Ahmed (CHI)",
-    "ros_points": 73,
-    "trend": "+0.0",
-    "quick_why": "Injury concern"
   },
   {
     "player": "CeeDee Lamb (DAL)",
@@ -10791,7 +10785,7 @@
     "player": "David Martin-Robinson (TEN)",
     "ros_points": 73,
     "trend": "+0.0",
-    "quick_why": "Steady"
+    "quick_why": "Injury concern"
   },
   {
     "player": "Sam Cotton (None)",
@@ -11230,6 +11224,12 @@
     "ros_points": 72,
     "trend": "+0.0",
     "quick_why": "Steady"
+  },
+  {
+    "player": "Salvon Ahmed (CHI)",
+    "ros_points": 72,
+    "trend": "-1.0",
+    "quick_why": "Injury concern"
   },
   {
     "player": "Bryce Williams (None)",
@@ -16158,12 +16158,6 @@
     "quick_why": "Veteran downgrade"
   },
   {
-    "player": "Carson Wentz (MIN)",
-    "ros_points": 67,
-    "trend": "+0.0",
-    "quick_why": "Injury concern"
-  },
-  {
     "player": "Damarr Aultman (None)",
     "ros_points": 67,
     "trend": "+0.0",
@@ -16426,6 +16420,12 @@
     "ros_points": 66,
     "trend": "+0.0",
     "quick_why": "Veteran downgrade"
+  },
+  {
+    "player": "Carson Wentz (MIN)",
+    "ros_points": 66,
+    "trend": "-1.0",
+    "quick_why": "Injury concern"
   },
   {
     "player": "Jimmie Hunt (None)",
