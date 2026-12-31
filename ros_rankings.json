@@ -90,12 +90,6 @@
     "quick_why": "Steady"
   },
   {
-    "player": "Omari Evans (KC)",
-    "ros_points": 78,
-    "trend": "+0.0",
-    "quick_why": "Steady"
-  },
-  {
     "player": "Tyler Snead (None)",
     "ros_points": 78,
     "trend": "+0.0",
@@ -597,6 +591,12 @@
     "player": "Elijah Sarratt (BAL)",
     "ros_points": 77,
     "trend": "+0.0",
+    "quick_why": "Steady"
+  },
+  {
+    "player": "Omari Evans (KC)",
+    "ros_points": 77,
+    "trend": "-1.0",
     "quick_why": "Steady"
   },
   {
@@ -1974,12 +1974,6 @@
     "quick_why": "Steady"
   },
   {
-    "player": "Robert Henry Jr. (WAS)",
-    "ros_points": 76,
-    "trend": "+0.0",
-    "quick_why": "Steady"
-  },
-  {
     "player": "Blake Proehl (None)",
     "ros_points": 76,
     "trend": "+0.0",
@@ -3198,7 +3192,7 @@
     "quick_why": "Steady"
   },
   {
-    "player": "Jacob De Jesus (None)",
+    "player": "Jacob De Jesus (SEA)",
     "ros_points": 76,
     "trend": "+0.0",
     "quick_why": "Steady"
@@ -4515,6 +4509,12 @@
     "player": "Tyler Kahmann (None)",
     "ros_points": 75,
     "trend": "+0.0",
+    "quick_why": "Steady"
+  },
+  {
+    "player": "Robert Henry Jr. (WAS)",
+    "ros_points": 75,
+    "trend": "-1.0",
     "quick_why": "Steady"
   },
   {
@@ -6145,12 +6145,6 @@
   },
   {
     "player": "Jacoby Jones (None)",
-    "ros_points": 75,
-    "trend": "+0.0",
-    "quick_why": "Steady"
-  },
-  {
-    "player": "Dallen Bentley (DEN)",
     "ros_points": 75,
     "trend": "+0.0",
     "quick_why": "Steady"
@@ -8458,6 +8452,12 @@
     "ros_points": 74,
     "trend": "+0.0",
     "quick_why": "Injury concern"
+  },
+  {
+    "player": "Dallen Bentley (DEN)",
+    "ros_points": 74,
+    "trend": "-1.0",
+    "quick_why": "Steady"
   },
   {
     "player": "Alize Mack (None)",
