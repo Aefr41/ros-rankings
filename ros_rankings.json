@@ -1125,7 +1125,7 @@
     "player": "Xavier Worthy (KC)",
     "ros_points": 77,
     "trend": "+0.0",
-    "quick_why": "Steady"
+    "quick_why": "Injury concern"
   },
   {
     "player": "Isaiah Spiller (None)",
@@ -1938,7 +1938,7 @@
     "quick_why": "Steady"
   },
   {
-    "player": "Corey Rucker (None)",
+    "player": "Corey Rucker (PHI)",
     "ros_points": 76,
     "trend": "+0.0",
     "quick_why": "Steady"
@@ -3567,7 +3567,7 @@
     "player": "Brian Thomas Jr. (JAX)",
     "ros_points": 76,
     "trend": "+0.0",
-    "quick_why": "Steady"
+    "quick_why": "Injury concern"
   },
   {
     "player": "Tory Horton (SEA)",
@@ -7734,7 +7734,7 @@
     "quick_why": "Steady"
   },
   {
-    "player": "Eli Pancol (None)",
+    "player": "Eli Pancol (DAL)",
     "ros_points": 74,
     "trend": "+0.0",
     "quick_why": "Steady"
@@ -9558,7 +9558,7 @@
     "quick_why": "Steady"
   },
   {
-    "player": "Zack Kuntz (None)",
+    "player": "Zack Kuntz (DAL)",
     "ros_points": 73,
     "trend": "+0.0",
     "quick_why": "Steady"
@@ -11100,7 +11100,7 @@
     "quick_why": "Steady"
   },
   {
-    "player": "Mitch Tinsley (None)",
+    "player": "Mitch Tinsley (CIN)",
     "ros_points": 73,
     "trend": "+0.0",
     "quick_why": "Steady"
@@ -14271,7 +14271,7 @@
     "player": "Christian McCaffrey (SF)",
     "ros_points": 70,
     "trend": "+0.0",
-    "quick_why": "Steady"
+    "quick_why": "Injury concern"
   },
   {
     "player": "Gunner Olszewski (NYG)",
@@ -15900,12 +15900,6 @@
     "quick_why": "Veteran downgrade"
   },
   {
-    "player": "Tyler Higbee (LAR)",
-    "ros_points": 67,
-    "trend": "+0.0",
-    "quick_why": "Veteran downgrade"
-  },
-  {
     "player": "Jarred Haggins (None)",
     "ros_points": 67,
     "trend": "+0.0",
@@ -16329,6 +16323,12 @@
     "player": "A.J. Green (None)",
     "ros_points": 66,
     "trend": "+0.0",
+    "quick_why": "Veteran downgrade"
+  },
+  {
+    "player": "Tyler Higbee (LAR)",
+    "ros_points": 66,
+    "trend": "-1.0",
     "quick_why": "Veteran downgrade"
   },
   {

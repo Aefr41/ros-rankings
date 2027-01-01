@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-31T19:15:48.678888",
+  "timestamp": "2027-01-01T01:01:26.313832",
   "players": {
     "QB": [
       {
@@ -3266,7 +3266,7 @@
         "rank": 9,
         "player_id": "12495",
         "name": "Ollie Gordon II",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "ros_pts": 78,
         "rank_change": 0,
         "trend": ""
@@ -4418,7 +4418,7 @@
         "rank": 137,
         "player_id": "9221",
         "name": "Jahmyr Gibbs",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "ros_pts": 76,
         "rank_change": 0,
         "trend": ""
@@ -5993,7 +5993,7 @@
         "rank": 312,
         "player_id": "12474",
         "name": "Woody Marks",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "ros_pts": 74,
         "rank_change": 0,
         "trend": ""
@@ -7163,7 +7163,7 @@
         "rank": 442,
         "player_id": "11435",
         "name": "Emanuel Wilson",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "ros_pts": 73,
         "rank_change": 0,
         "trend": ""
@@ -7739,7 +7739,7 @@
         "rank": 506,
         "player_id": "5850",
         "name": "Josh Jacobs",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "ros_pts": 72,
         "rank_change": 0,
         "trend": ""
@@ -8342,7 +8342,7 @@
         "rank": 573,
         "player_id": "4034",
         "name": "Christian McCaffrey",
-        "injury_status": null,
+        "injury_status": "Doubtful",
         "ros_pts": 70,
         "rank_change": 0,
         "trend": ""
@@ -10153,7 +10153,7 @@
         "rank": 90,
         "player_id": "11624",
         "name": "Xavier Worthy",
-        "injury_status": "Questionable",
+        "injury_status": "Out",
         "ros_pts": 77,
         "rank_change": 0,
         "trend": ""
@@ -10207,7 +10207,7 @@
         "rank": 96,
         "player_id": "13394",
         "name": "Josh Cameron",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "ros_pts": 77,
         "rank_change": 0,
         "trend": ""
@@ -10459,7 +10459,7 @@
         "rank": 124,
         "player_id": "13346",
         "name": "Denzel Boston",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "ros_pts": 77,
         "rank_change": 0,
         "trend": ""
@@ -11827,7 +11827,7 @@
         "rank": 276,
         "player_id": "11631",
         "name": "Brian Thomas Jr.",
-        "injury_status": "Questionable",
+        "injury_status": "Out",
         "ros_pts": 76,
         "rank_change": 0,
         "trend": ""
@@ -11899,7 +11899,7 @@
         "rank": 284,
         "player_id": "12547",
         "name": "Kyle Williams",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "ros_pts": 76,
         "rank_change": 0,
         "trend": ""
@@ -13249,7 +13249,7 @@
         "rank": 434,
         "player_id": "10225",
         "name": "Jonathan Mingo",
-        "injury_status": "Out",
+        "injury_status": "IR",
         "ros_pts": 75,
         "rank_change": 0,
         "trend": ""
@@ -16894,7 +16894,7 @@
         "rank": 839,
         "player_id": "6798",
         "name": "Jalen Reagor",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "ros_pts": 73,
         "rank_change": 0,
         "trend": ""
@@ -16912,7 +16912,7 @@
         "rank": 841,
         "player_id": "11320",
         "name": "Nikko Remigio",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "ros_pts": 73,
         "rank_change": 0,
         "trend": ""
@@ -18505,7 +18505,7 @@
         "rank": 1018,
         "player_id": "7090",
         "name": "Darnell Mooney",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "ros_pts": 71,
         "rank_change": 0,
         "trend": ""
@@ -22989,7 +22989,7 @@
         "rank": 151,
         "player_id": "13299",
         "name": "Nate Boerkircher",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "ros_pts": 75,
         "rank_change": 0,
         "trend": ""
@@ -25419,7 +25419,7 @@
         "rank": 421,
         "player_id": "10871",
         "name": "Luke Schoonmaker",
-        "injury_status": "Out",
+        "injury_status": "IR",
         "ros_pts": 72,
         "rank_change": 0,
         "trend": ""
@@ -26614,165 +26614,165 @@
       },
       {
         "rank": 554,
-        "player_id": "3271",
-        "name": "Tyler Higbee",
-        "injury_status": null,
-        "ros_pts": 67,
-        "rank_change": 0,
-        "trend": ""
-      },
-      {
-        "rank": 555,
         "player_id": "943",
         "name": "Kyle Rudolph",
         "injury_status": null,
         "ros_pts": 67,
-        "rank_change": 0,
-        "trend": ""
+        "rank_change": 1,
+        "trend": "\u25b2"
       },
       {
-        "rank": 556,
+        "rank": 555,
         "player_id": "963",
         "name": "Luke Stocker",
         "injury_status": null,
         "ros_pts": 67,
-        "rank_change": 0,
-        "trend": ""
+        "rank_change": 1,
+        "trend": "\u25b2"
       },
       {
-        "rank": 557,
+        "rank": 556,
         "player_id": "3588",
         "name": "Michael Miller",
         "injury_status": null,
         "ros_pts": 67,
-        "rank_change": 0,
-        "trend": ""
+        "rank_change": 1,
+        "trend": "\u25b2"
       },
       {
-        "rank": 558,
+        "rank": 557,
         "player_id": "3908",
         "name": "Eric Wallace",
         "injury_status": null,
         "ros_pts": 67,
-        "rank_change": 0,
-        "trend": ""
+        "rank_change": 1,
+        "trend": "\u25b2"
       },
       {
-        "rank": 559,
+        "rank": 558,
         "player_id": "2756",
         "name": "Andrew Gleichert",
         "injury_status": null,
         "ros_pts": 67,
-        "rank_change": 0,
-        "trend": ""
+        "rank_change": 1,
+        "trend": "\u25b2"
       },
       {
-        "rank": 560,
+        "rank": 559,
         "player_id": "2886",
         "name": "Justin Sinz",
         "injury_status": null,
         "ros_pts": 67,
-        "rank_change": 0,
-        "trend": ""
+        "rank_change": 1,
+        "trend": "\u25b2"
       },
       {
-        "rank": 561,
+        "rank": 560,
         "player_id": "964",
         "name": "Lance Kendricks",
         "injury_status": null,
         "ros_pts": 67,
-        "rank_change": 0,
-        "trend": ""
+        "rank_change": 1,
+        "trend": "\u25b2"
       },
       {
-        "rank": 562,
+        "rank": 561,
         "player_id": "4217",
         "name": "George Kittle",
         "injury_status": null,
         "ros_pts": 67,
-        "rank_change": 0,
-        "trend": ""
+        "rank_change": 1,
+        "trend": "\u25b2"
       },
       {
-        "rank": 563,
+        "rank": 562,
         "player_id": "3258",
         "name": "Nick Vannett",
         "injury_status": null,
         "ros_pts": 67,
-        "rank_change": 0,
-        "trend": ""
+        "rank_change": 1,
+        "trend": "\u25b2"
       },
       {
-        "rank": 564,
+        "rank": 563,
         "player_id": "5032",
         "name": "Jordan Akins",
         "injury_status": null,
         "ros_pts": 67,
-        "rank_change": 0,
-        "trend": ""
+        "rank_change": 1,
+        "trend": "\u25b2"
       },
       {
-        "rank": 565,
+        "rank": 564,
         "player_id": "868",
         "name": "Virgil Green",
         "injury_status": null,
         "ros_pts": 67,
-        "rank_change": 0,
-        "trend": ""
+        "rank_change": 1,
+        "trend": "\u25b2"
       },
       {
-        "rank": 566,
+        "rank": 565,
         "player_id": "2930",
         "name": "Justin Tukes",
         "injury_status": null,
         "ros_pts": 67,
-        "rank_change": 0,
-        "trend": ""
+        "rank_change": 1,
+        "trend": "\u25b2"
       },
       {
-        "rank": 567,
+        "rank": 566,
         "player_id": "1223",
         "name": "Garrett Celek",
         "injury_status": null,
         "ros_pts": 67,
-        "rank_change": 0,
-        "trend": ""
+        "rank_change": 1,
+        "trend": "\u25b2"
       },
       {
-        "rank": 568,
+        "rank": 567,
         "player_id": "1425",
         "name": "Ryan Griffin",
         "injury_status": null,
         "ros_pts": 67,
-        "rank_change": 0,
-        "trend": ""
+        "rank_change": 1,
+        "trend": "\u25b2"
       },
       {
-        "rank": 569,
+        "rank": 568,
         "player_id": "2251",
         "name": "Logan Thomas",
         "injury_status": null,
         "ros_pts": 67,
-        "rank_change": 0,
-        "trend": ""
+        "rank_change": 1,
+        "trend": "\u25b2"
       },
       {
-        "rank": 570,
+        "rank": 569,
         "player_id": "2957",
         "name": "Ernst Brun",
         "injury_status": null,
         "ros_pts": 66,
-        "rank_change": 0,
-        "trend": ""
+        "rank_change": 1,
+        "trend": "\u25b2"
       },
       {
-        "rank": 571,
+        "rank": 570,
         "player_id": "812",
         "name": "Lee Smith",
         "injury_status": null,
         "ros_pts": 66,
-        "rank_change": 0,
-        "trend": ""
+        "rank_change": 1,
+        "trend": "\u25b2"
+      },
+      {
+        "rank": 571,
+        "player_id": "3271",
+        "name": "Tyler Higbee",
+        "injury_status": null,
+        "ros_pts": 66,
+        "rank_change": -17,
+        "trend": "\u25bc"
       },
       {
         "rank": 572,
